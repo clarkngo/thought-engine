@@ -1,0 +1,102 @@
+"""Carousel for "Before You Pay for a Microcredential: 5 Checks" (2026-12-02): re-angle of the Nov 30-Dec 2 series.
+
+Cover, five checks (one per slide), and a closing line. Writes static slide SVGs into the post's slides/ folder:
+
+    npm run carousel -- content/posts/2026-12-02-before-you-pay-for-a-microcredential
+"""
+from pathlib import Path
+
+from five_moves import actor, bubble, scene_card, text_lines
+from people import CERT, CHECK, CODE, PROFESSOR, STEPS, STUDENT
+from pixel import ACCENT, ALERT, INK, document, sprite
+from start_small import BAG
+
+OUT = Path(__file__).resolve().parents[2] / "content/posts/2026-12-02-before-you-pay-for-a-microcredential/slides"
+GRAY = "#5d6470"
+TOTAL = 7
+
+
+def footer(n):
+    dots = "".join(
+        f'<rect x="{60 + i * 34}" y="1000" width="22" height="22" fill="{ACCENT if i == n else "#d8d4c9"}"/>'
+        for i in range(TOTAL)
+    )
+    arrow = f'<text x="1020" y="1020" font-size="30" font-weight="800" fill="{ACCENT}" text-anchor="end">→</text>' if n < TOTAL - 1 else ""
+    return f"""
+  {dots}
+  <text x="{1020 if n == TOTAL - 1 else 970}" y="1019" font-size="24" font-weight="700" fill="{GRAY}" text-anchor="end">Clark Ngo</text>
+  {arrow}"""
+
+
+def cert(x, y=420, px=14):
+    return sprite(CERT, x, y, px)
+
+
+# (title lines, scene, evidence lines, source)
+CHECKS = [
+    (["Is it tied to", "a real job?"],
+     actor(STUDENT, 190) + cert(380) + sprite(BAG, 640, 470, 14),
+     ["A first job-relevant credential: about 6.8% higher", "wages for workers without a bachelor's.", "Unrelated ones: no gain, or a penalty."],
+     "Brookings, Levy Yeyati, Seyal &amp; Henn (2025). Resume data; associations."),
+    (["Is it tested,", "or just attended?"],
+     actor(STUDENT, 190) + bubble(CHECK, 330) + cert(620),
+     ["Exam-based certifications (think CPA or Security+)", "showed strong returns when job-relevant.", "Completion certificates: a one-time bump."],
+     "Brookings, Levy Yeyati, Seyal &amp; Henn (2025)"),
+    (["Was it built", "with employers?"],
+     actor(PROFESSOR, 190) + cert(400) + actor(STUDENT, 650),
+     ["In Coursera's 2026 survey, 82% of employers", "valued industry-partnered microcredentials more", "than academic-only ones."],
+     "Coursera Micro-Credentials Impact Report 2026 (vendor survey)"),
+    (["Does it stack", "toward something?"],
+     actor(STUDENT, 190) + bubble(STEPS, 330) + cert(560, 470, 10) + cert(680, 430, 10) + cert(800, 390, 10),
+     ["Each additional relevant credential: about +1%.", "Unrelated badges: zero. Stack toward a role,", "a license, or a degree, not a collection."],
+     "Brookings (2025); the pathway advice is my recommendation"),
+    (["Does it leave you", "with proof?"],
+     actor(STUDENT, 190) + bubble(CODE, 330) + actor(PROFESSOR, 650) + bubble(CHECK, 790),
+     ["When large firms dropped degree requirements,", "fewer than 1 in 700 hires changed. A badge alone", "may not move a hiring manager. Work they can see might."],
+     "Burning Glass Institute + Harvard Business School (2024); last line is my read"),
+]
+
+
+def cover():
+    return f"""
+  <rect x="60" y="120" width="16" height="250" fill="{ACCENT}"/>
+  <text x="100" y="196" font-size="76" font-weight="800" fill="{INK}">Before you pay for</text>
+  <text x="100" y="284" font-size="76" font-weight="800" fill="{INK}">a microcredential:</text>
+  <text x="100" y="372" font-size="76" font-weight="800" fill="{ACCENT}">5 checks.</text>
+  {actor(STUDENT, 300, 470)}{sprite(BAG, 460, 580, 10)}{cert(640, 470)}""" + text_lines(
+        ["Laid off, or worried you'll be?", "Not every credential pays."], 720, 40, INK, 700
+    ) + text_lines(["Here's what the evidence says does."], 880, 40, ACCENT, 800)
+
+
+def check(i):
+    title_lines, scene, evidence, source = CHECKS[i]
+    return (
+        f'\n  <text x="60" y="96" font-size="24" font-weight="800" fill="{GRAY}" letter-spacing="2">CHECK {i + 1} OF 5</text>'
+        + text_lines(title_lines, 176, 72, ACCENT, 800, 84)
+        + scene_card(scene)
+        + text_lines(evidence, 722, 34, INK, 600, 46)
+        + f'\n  <text x="60" y="934" font-size="22" fill="{GRAY}">{source}</text>'
+    )
+
+
+def closing():
+    return (
+        text_lines(["A credential", "is a signal."], 220, 110, ACCENT, 800, 124)
+        + text_lines(["Make sure it signals a job,", "not just effort."], 520, 50, INK, 800, 66)
+        + text_lines(["The strongest pairing: an industry certification,", "plus a course that adds real work and credit."], 690, 34, INK, 600, 46)
+        + text_lines(["Which check would you add?"], 860, 44, ALERT, 800)
+        + f'\n  <text x="60" y="950" font-size="24" fill="{GRAY}">Tell me in the comments. (The pairing is my recommendation.)</text>'
+    )
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    slides = [cover()] + [check(i) for i in range(5)] + [closing()]
+    for n, body in enumerate(slides):
+        path = OUT / f"slide-{n + 1}.svg"
+        path.write_text(document(body + footer(n), "", "Generated by scripts/visuals/microcredential_checks.py."))
+        print(f"Wrote {path}")
+
+
+if __name__ == "__main__":
+    main()

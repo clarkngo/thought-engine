@@ -1,0 +1,98 @@
+"""Carousel for "Don't Be the Human API: 5 Moves" (2026-12-18): re-angle of the human-sandwich week (Dec 14-16).
+
+Cover, five moves (one per slide), and a closing line. Writes static slide SVGs into the post's slides/ folder:
+
+    npm run carousel -- content/posts/2026-12-18-dont-be-the-human-api
+"""
+from pathlib import Path
+
+from five_moves import actor, bubble, scene_card, text_lines
+from handoff import ROBOT
+from people import CHECK, CODE, PROFESSOR, QUESTION, STEPS, STUDENT
+from pixel import ACCENT, ALERT, INK, document, sprite
+from workslop_grid import SLOP
+
+OUT = Path(__file__).resolve().parents[2] / "content/posts/2026-12-18-dont-be-the-human-api/slides"
+GRAY = "#5d6470"
+TOTAL = 7
+
+
+def footer(n):
+    dots = "".join(
+        f'<rect x="{60 + i * 34}" y="1000" width="22" height="22" fill="{ACCENT if i == n else "#d8d4c9"}"/>'
+        for i in range(TOTAL)
+    )
+    arrow = f'<text x="1020" y="1020" font-size="30" font-weight="800" fill="{ACCENT}" text-anchor="end">→</text>' if n < TOTAL - 1 else ""
+    return f"""
+  {dots}
+  <text x="{1020 if n == TOTAL - 1 else 970}" y="1019" font-size="24" font-weight="700" fill="{GRAY}" text-anchor="end">Clark Ngo</text>
+  {arrow}"""
+
+
+# (title lines, scene, evidence lines, source)
+MOVES = [
+    (["Don't forward what", "you didn't read."],
+     actor(ROBOT, 190) + sprite(SLOP, 420, 450, 16) + actor(STUDENT, 650),
+     ["40% of U.S. desk workers received AI workslop", "last month: content that looks good but lacks", "substance. Each took about 2 hours to resolve."],
+     "BetterUp Labs + Stanford Social Media Lab (2025). 1,150 workers, self-reported."),
+    (["Review the judgment,", "not the typos."],
+     actor(PROFESSOR, 190) + bubble(CHECK, 330) + actor(ROBOT, 650) + bubble(QUESTION, 790),
+     ["People checking an AI's figures caught 82% of", "swapped-digit typos, but only 31% of errors that", "needed an understanding of the rules."],
+     "Beck, Eckman, Kern &amp; Kreuter, Harvard Data Science Review (2026). 2,784 people."),
+    (["Make fixing as easy", "as approving."],
+     actor(STUDENT, 190) + bubble(STEPS, 330) + actor(ROBOT, 650),
+     ["When flagging an AI error also meant typing", "the fix, people flagged fewer errors.", "Friction decides what gets corrected."],
+     "Beck et al. (2026); the last line is my read"),
+    (["Don't sign for what", "you can't stop."],
+     actor(ROBOT, 190) + actor(STUDENT, 420) + f'<rect x="380" y="380" width="200" height="48" fill="{ALERT}"/><text x="480" y="414" font-size="26" font-weight="800" fill="#fff" text-anchor="middle" letter-spacing="2">BLAME</text>' + actor(ROBOT, 650),
+     ["A \"moral crumple zone\": when automation fails,", "blame lands on the nearest human, protecting", "the system. Ask for authority, or a clear record."],
+     "Elish, Engaging Science, Technology, and Society (2019); the advice is mine"),
+    (["Show proof a bot", "can't fake."],
+     actor(STUDENT, 190) + bubble(CODE, 330) + actor(PROFESSOR, 650) + bubble(CHECK, 790),
+     ["89% of U.K. and Irish employers believe they've", "turned away real candidates as fake or AI.", "A work sample or a conversation cuts through."],
+     "Greenhouse 2026 Future of Hiring (vendor survey); the last line is my read"),
+]
+
+
+def cover():
+    return f"""
+  <rect x="60" y="120" width="16" height="250" fill="{ACCENT}"/>
+  <text x="100" y="196" font-size="76" font-weight="800" fill="{INK}">Don't be the</text>
+  <text x="100" y="284" font-size="76" font-weight="800" fill="{INK}">human API.</text>
+  <text x="100" y="372" font-size="76" font-weight="800" fill="{ACCENT}">5 moves.</text>
+  {actor(ROBOT, 240, 450)}{actor(STUDENT, 460, 450)}{actor(ROBOT, 680, 450)}""" + text_lines(
+        ["AI on one side. AI on the other.", "You in the middle."], 720, 40, INK, 700
+    ) + text_lines(["Here's how to stay in control."], 880, 40, ACCENT, 800)
+
+
+def move(i):
+    title_lines, scene, evidence, source = MOVES[i]
+    return (
+        f'\n  <text x="60" y="96" font-size="24" font-weight="800" fill="{GRAY}" letter-spacing="2">MOVE {i + 1} OF 5</text>'
+        + text_lines(title_lines, 176, 72, ACCENT, 800, 84)
+        + scene_card(scene)
+        + text_lines(evidence, 722, 34, INK, 600, 46)
+        + f'\n  <text x="60" y="934" font-size="22" fill="{GRAY}">{source}</text>'
+    )
+
+
+def closing():
+    return (
+        text_lines(["Be the check,", "not the relay."], 220, 110, ACCENT, 800, 124)
+        + text_lines(["A relay passes things along.", "A check can stop them."], 520, 50, INK, 800, 66)
+        + text_lines(["Where are you the person", "between two AIs?"], 760, 44, ALERT, 800, 58)
+        + f'\n  <text x="60" y="920" font-size="24" fill="{GRAY}">Tell me in the comments.</text>'
+    )
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    slides = [cover()] + [move(i) for i in range(5)] + [closing()]
+    for n, body in enumerate(slides):
+        path = OUT / f"slide-{n + 1}.svg"
+        path.write_text(document(body + footer(n), "", "Generated by scripts/visuals/human_api.py."))
+        print(f"Wrote {path}")
+
+
+if __name__ == "__main__":
+    main()

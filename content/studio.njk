@@ -13,6 +13,7 @@ eleventyExcludeFromCollections: true
 
 {% for item in linkedinCopy %}
 <section class="studio-item">
+  <p class="meta studio-date">{{ item.date }} · {{ item.kind }} · {% if item.draft %}Draft{% else %}Posted{% endif %}</p>
   <h2><a href="{{ item.url }}">{{ item.title }}</a></h2>
   {% if item.downloads.length %}
   <p class="meta">Download for LinkedIn:
