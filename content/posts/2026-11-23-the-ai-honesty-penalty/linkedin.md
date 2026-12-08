@@ -55,4 +55,4 @@ Notes: Duke: four preregistered online experiments (N = 4,439). "Lazier" compare
 
 ## Visual
 
-Upload `visual.gif` (or `visual.mp4`). Re-render: python3 scripts/visuals/honesty_penalty.py, then npm run render -- content/posts/2026-11-23-the-ai-honesty-penalty/visual.svg
+Upload `visual-comic2.gif` (or `visual-comic2.mp4`). Alternates: `visual.gif` (split scene: the penalty depends on who judges), `visual-comic.gif` (comic strip: use AI, say so, get judged, hide it next time). Re-render: python3 scripts/visuals/honesty_penalty_comic2.py (or honesty_penalty.py / honesty_penalty_comic.py), then npm run render -- content/posts/2026-11-23-the-ai-honesty-penalty/<visual>.svg

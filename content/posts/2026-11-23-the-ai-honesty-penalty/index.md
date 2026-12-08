@@ -5,13 +5,12 @@ date: 2026-11-23
 pillar: "Higher Education & Pedagogy"
 format: research
 keywords: [AI disclosure, AI at work, social penalty, transparency, hiding AI use, evaluation, managers, academic integrity, AI policy]
-visual: visual.svg
+visual: visual-comic2.svg
 visual_type: image
-alt: "A pixel scene. A worker hands in a document; an AI-assisted tag appears on it; label: identical work. Below, two panels judge the same work. Left, an evaluator who rarely uses AI shows a red X: lazy? Rated lazier; picks the non-AI one. Right, an evaluator who uses AI daily, with a small robot beside them, shows a green check: fine. No laziness penalty; picks the daily AI user. Caption: identical work, AI disclosed, 24 points less likely to be recommended. Sources: Reif, Larrick and Soll, PNAS 2025, 4 experiments, 4,439 people; Atlassian Teamwork Lab 2026, 961 U.S. knowledge workers."
+alt: "A three-panel pixel comic. Panel 1, the policy: a manager beside a blue poster reading disclose your AI use; caption: be transparent. Panel 2, one says so: a worker with an AI-assisted tag faces the manager, who shows a red X; caption: lazy? Panel 3, everyone else: two coworkers, each with a robot ducking behind their desk; caption: uses it quietly. Title: we asked for honesty, we taught silence. Below: identical work with AI disclosed was 24 points less likely to be recommended for a big project. Make disclosure safe before you make it mandatory. Sources: Atlassian Teamwork Lab 2026; Reif, Larrick and Soll, PNAS 2025. Panel 3 is illustrative."
 source:
   name: "Reif, Larrick & Soll, Evidence of a social evaluation penalty for using AI (PNAS, 2025)"
   url: "https://doi.org/10.1073/pnas.2426766122"
-draft: true
 ---
 
 We tell people to be transparent about their AI use. Then we judge them for it.

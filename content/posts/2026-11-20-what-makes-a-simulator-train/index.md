@@ -10,8 +10,13 @@ visual_type: carousel
 carousel: carousel.pdf
 alt: "Cover of a six-slide carousel, A simulator is not a training program. AI can now play the patient, the client, the customer, the opposing counsel; four things turn practice into skill. The moves are feedback not just reps, rehearse the hard moment, then a check pilot, and measure the skill not the hours. The last slide answers who plays the coach: both. The AI watches every rep and flags what needs a person; a person coaches the flags and signs off."
 source:
-  name: "Louie et al., CHI 2026; Shaikh et al., CHI 2024; 14 CFR 121.434"
-  url: "https://arxiv.org/abs/2505.02428"
+  name: "Louie et al., Can LLM-Simulated Practice and Feedback Upskill Human Counselors? (CHI 2026)"
+  url: "https://doi.org/10.1145/3772318.3791821"
+sources:
+  - name: "Shaikh et al., Rehearsal: Simulating Conflict to Teach Conflict Resolution (CHI 2024)"
+    url: "https://doi.org/10.1145/3613904.3642159"
+  - name: "14 CFR 121.434, Operating experience, operating cycles, and consolidation of knowledge and skills"
+    url: "https://www.law.cornell.edu/cfr/text/14/121.434"
 ---
 
 AI can now play the patient, the client, the customer, and the opposing counsel. That doesn't make a simulator a training program.
