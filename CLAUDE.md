@@ -78,11 +78,16 @@ alt: "Plain description of what the visual shows. Searchable, so name the key co
 source:
   name: "Source name"
   url: "https://..."
+sources:                                       # optional: further sources, one entry per work (never combine two in one name)
+  - name: "Second source name"
+    url: "https://..."
 draft: true                                    # remove when the visual is committed and the post is final
 ---
 ```
 
 - For a carousel, set `visual` to the cover image and `carousel` to the PDF.
+- **Sources page:** `/sources/` lists every cited work (list, filter, and a map), built by `scripts/lib/sources.mjs` from `source`/`sources`, article reference lists, the first comment in `linkedin.md`, and external links in the body. Prefer DOI links so the same work merges across posts.
+- **Overlap check before drafting:** `npm run sources -- <author, title, or DOI>` shows every post that already cites it, or says it's fresh.
 - Keep `draft: true` until the real visual file exists. Drafts show locally but are left out of the live site.
 - Preview locally with `npm start` (http://localhost:8080/thought-engine/).
 - Statistics must come from the primary source. If a number is derived (e.g. summing a paper's sub-percentages), say so in the first comment.

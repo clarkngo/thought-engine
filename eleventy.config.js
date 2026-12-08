@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import path from "node:path";
 import { HtmlBasePlugin } from "@11ty/eleventy";
+import { collectSources } from "./scripts/lib/sources.mjs";
 
 // Drafts are visible locally and left out of the production build (ELEVENTY_ENV=production).
 const isProduction = process.env.ELEVENTY_ENV === "production";
@@ -45,10 +46,18 @@ function readLinkedInCopy() {
       }
       const title = (text.match(/^# LinkedIn copy: (.+)$/m) || [])[1] || slug;
       const files = readdirSync(path.join(dir, slug));
+      const indexFile = path.join(dir, slug, "index.md");
+      const front = existsSync(indexFile) ? readFileSync(indexFile, "utf8").split(/^---$/m)[1] || "" : "";
+      const isoDate = (front.match(/^date:\s*(\d{4}-\d{2}-\d{2})/m) || [])[1] || slug.slice(0, 10);
       entries.push({
         slug,
         title,
         url: `/${section}/${slug}/`,
+        kind: section === "articles" ? "Article" : "Post",
+        date: new Date(isoDate).toLocaleDateString("en-US", {
+          weekday: "short", month: "short", day: "numeric", year: "numeric", timeZone: "UTC",
+        }),
+        draft: /^draft:\s*true\s*$/m.test(front),
         post: sections["post"] || "",
         firstComment: sections["first comment"] || "",
         downloads: files.filter((f) => /\.(gif|mp4|pdf)$/.test(f)).sort(),
@@ -78,6 +87,17 @@ export default function (eleventyConfig) {
   });
 
   eleventyConfig.addGlobalData("linkedinCopy", readLinkedInCopy);
+  // Every cited source, merged across posts and articles (drafts only in local builds).
+  eleventyConfig.addGlobalData("sourcesIndex", () => {
+    const sources = collectSources({ includeDrafts: !isProduction });
+    const seen = new Set();
+    return sources.map((s) => {
+      let id = slugify(s.name).slice(0, 60) || slugify(s.key);
+      while (seen.has(id)) id += "-2";
+      seen.add(id);
+      return { ...s, id, pillars: [...new Set(s.uses.map((u) => u.pillar).filter(Boolean))] };
+    });
+  });
 
   const byDate = (a, b) => b.date - a.date;
   eleventyConfig.addCollection("posts", (api) => api.getFilteredByGlob("content/posts/*/index.md").sort(byDate));
@@ -92,6 +112,8 @@ export default function (eleventyConfig) {
   // Folder name of a post/article (fileSlug drops the date prefix, so it can't be used to match `related`).
   eleventyConfig.addFilter("folder", (inputPath) => path.basename(path.dirname(inputPath)));
   eleventyConfig.addFilter("head", (items, n) => items.slice(0, n));
+  // Number of distinct posts/articles that cite at least one source.
+  eleventyConfig.addFilter("citingCount", (sources) => new Set(sources.flatMap((s) => s.uses.map((u) => u.url))).size);
   eleventyConfig.addFilter("isoDate", (date) => date.toISOString().slice(0, 10));
   eleventyConfig.addFilter("citationDate", (date) => date.toISOString().slice(0, 10).replaceAll("-", "/"));
   eleventyConfig.addFilter("year", (date) => date.getUTCFullYear());

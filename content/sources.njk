@@ -1,0 +1,60 @@
+---
+layout: base.njk
+title: Sources
+permalink: /sources/
+description: "Every study, report, and dataset cited across Thought Engine, with the posts and articles that use each one."
+---
+<section class="intro">
+  <h1>Sources</h1>
+  <p>Every study, report, and dataset cited in the posts and articles: {{ sourcesIndex.length }} sources across {{ sourcesIndex | citingCount }} posts and articles. Each one lists where it was used, newest first.</p>
+</section>
+
+<div class="gallery-controls">
+  <label class="visually-hidden" for="source-filter">Filter sources</label>
+  <input id="source-filter" type="search" placeholder="Filter by author, title, publisher, or post" autocomplete="off">
+  <div class="chips" role="group" aria-label="Filter by topic">
+    <button type="button" class="chip" data-pillar="" aria-pressed="true">All</button>
+    {% for p in site.pillars %}<button type="button" class="chip" data-pillar="{{ p }}" aria-pressed="false">{{ p }}</button>{% endfor %}
+  </div>
+</div>
+
+<section class="source-map" aria-labelledby="map-heading">
+  <h2 id="map-heading">Map</h2>
+  <p class="meta">Circles are sources, sized by how often they're cited. Squares are posts and articles, colored by topic. Hover to highlight connections; select a circle to jump to that source, or a square to open the post.</p>
+  <svg id="source-graph" viewBox="0 0 1000 620" role="img" aria-label="Network map of sources and the posts that cite them"></svg>
+  <ul class="graph-legend">
+    <li><span class="swatch swatch-source"></span>Source</li>
+    {% for p in site.pillars %}<li><span class="swatch swatch-p{{ loop.index0 }}"></span>{{ p }}</li>{% endfor %}
+  </ul>
+</section>
+
+<section class="source-index" data-pagefind-body>
+  <span data-pagefind-filter="type:Sources" hidden></span>
+  <h2>All sources</h2>
+  <ol class="source-list" id="source-list">
+    {% for s in sourcesIndex %}
+    <li class="source-item" id="{{ s.id }}"
+        data-pillars="{{ s.pillars | join('|') }}"
+        data-text="{{ [s.name, s.citation, s.host] | join(' ') | lower }}{% for u in s.uses %} {{ u.title | lower }}{% endfor %}">
+      <div class="source-head">
+        <a href="{{ s.url }}">{{ s.name }}</a>
+        <span class="badge">{{ s.uses.length }} {{ "use" if s.uses.length == 1 else "uses" }}</span>
+      </div>
+      {% if s.citation and s.citation != s.name %}<p class="source-cite">{{ s.citation }}</p>{% endif %}
+      <p class="meta" data-pagefind-ignore>{{ s.host }}</p>
+      <ul class="source-uses">
+        {% for u in s.uses %}<li><time datetime="{{ u.date | isoDate }}">{{ u.date | readableDate }}</time> · <a href="{{ u.url }}">{{ u.title }}</a>{% if u.section == "articles" %} · Article{% endif %}{% if u.draft %} · <span class="badge">Draft</span>{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </li>
+    {% endfor %}
+  </ol>
+  <p class="empty" id="source-empty" hidden>No sources match.</p>
+</section>
+
+<script type="application/json" id="sources-data">{{ {
+  pillars: site.pillars,
+  base: '/' | url,
+  sources: sourcesIndex
+} | dump | safe }}</script>
+<script src="/assets/sources.js"></script>

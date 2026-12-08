@@ -24,8 +24,12 @@ layout: base.njk
     {{ content | safe }}
   </div>
 
-  {% if source %}
+  {% if source and sources %}
+  <p class="source">Sources: <a href="{{ source.url }}">{{ source.name }}</a>{% for s in sources %}; <a href="{{ s.url }}">{{ s.name }}</a>{% endfor %}</p>
+  {% elif source %}
   <p class="source">Source: <a href="{{ source.url }}">{{ source.name }}</a></p>
+  {% elif sources %}
+  <p class="source">Sources: {% for s in sources %}<a href="{{ s.url }}">{{ s.name }}</a>{% if not loop.last %}; {% endif %}{% endfor %}</p>
   {% endif %}
 
   {% for a in collections.articles %}{% if (page.inputPath | folder) in (a.data.related or []) %}
