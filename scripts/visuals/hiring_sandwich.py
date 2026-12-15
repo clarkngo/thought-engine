@@ -12,7 +12,7 @@ from handoff import QUESTION, ROBOT
 from people import PROFESSOR, STUDENT
 from pixel import ACCENT, ALERT, INK, document, pixel_arrow, sprite, title
 
-OUT = Path(__file__).resolve().parents[2] / "content/posts/2026-12-16-written-by-ai-screened-by-ai/visual.svg"
+OUT = Path(__file__).resolve().parents[2] / "backlog/greenhouse-hiring-sandwich/visual.svg"
 GRAY = "#5d6470"
 PAGE = """
 XXXXXXXXXX.

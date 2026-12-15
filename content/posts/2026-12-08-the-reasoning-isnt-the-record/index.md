@@ -11,7 +11,6 @@ alt: "A giant 25%: how often Claude 3.7 Sonnet's reasoning mentioned a hint it h
 source:
   name: "Chen et al. (Anthropic), Reasoning Models Don't Always Say What They Think (arXiv 2505.05410, 2025)"
   url: "https://arxiv.org/abs/2505.05410"
-draft: true
 ---
 
 25%.

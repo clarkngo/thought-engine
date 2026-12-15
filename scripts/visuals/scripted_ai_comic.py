@@ -11,7 +11,7 @@ from handoff import ROBOT
 from people import QUESTION, STUDENT
 from pixel import ACCENT, ALERT, INK, SUCCESS, document, sprite, title
 
-OUT = Path(__file__).resolve().parents[2] / "content/posts/2026-12-10-scripted-ai/visual.svg"
+OUT = Path(__file__).resolve().parents[2] / "content/posts/2026-12-10-scripted-ai/visual-comic.svg"
 GRAY = "#5d6470"
 TOP, PW, PH = 290, 300, 440
 XS = [60, 390, 720]

@@ -54,4 +54,4 @@ Note: the TaskRabbit case was a red-team evaluation, not a deployed product. The
 
 ## Visual
 
-Upload `visual.gif` (or `visual.mp4`). Re-render: python3 scripts/visuals/scripted_ai_comic.py, then npm run render -- content/posts/2026-12-10-scripted-ai/visual.svg
+Upload `visual.gif` (or `visual.mp4`): film and record as parallel rows, from scripts/visuals/scripted_ai_film.py. Alternates: `visual-chat.*` (scripted_ai_chat.py) and `visual-comic.*` (scripted_ai_comic.py).

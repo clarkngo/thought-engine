@@ -10,7 +10,7 @@ import random
 from people import STUDENT
 from pixel import ALERT, INK, document, sprite, title
 
-OUT = Path(__file__).resolve().parents[2] / "content/posts/2026-12-15-workslop-lands-on-a-person/visual.svg"
+OUT = Path(__file__).resolve().parents[2] / "backlog/workslop-lands-on-a-person/visual.svg"
 GRAY = "#5d6470"
 COLS, ROWS, DX, DY, X0, Y0 = 10, 10, 50, 52, 60, 300
 SLOP = """

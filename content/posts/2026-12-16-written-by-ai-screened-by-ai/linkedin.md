@@ -1,50 +1,47 @@
-# LinkedIn copy: Written by AI. Screened by AI. Rejected as AI.
+# LinkedIn copy: Written by AI. Screened by the Same AI.
 
 ## Post
 
-Job seekers now write for two readers.
+Job seekers use AI to write their resumes.
 
-The bot that screens them.
+Employers use AI to screen them.
 
-And the human who suspects them of being a bot.
+What happens when it's the same AI?
 
-Greenhouse surveyed both sides this fall.
+Researchers tested it with 2,245 real resumes.
 
-Candidates (U.S.):
-77% used AI in their job search.
-60% have changed, or considered changing, how they write so they don't sound like AI.
-81% were rejected in the past year without talking to anyone.
+They had several AI models rewrite each one for the same candidate. Then they asked the models to pick.
 
-Employers (U.K. and Ireland):
-89% believe they've turned away real candidates whose applications seemed fake or AI-generated.
+The models consistently preferred resumes they had written themselves.
 
-AI writes. AI screens.
+Over human-written versions. Over other models' versions. Even with content quality controlled.
 
-The actual person gets lost in the middle.
+In simulated hiring across 24 occupations, candidates who used the screener's own model were 23% to 60% more likely to be shortlisted than equally qualified people who wrote their own.
 
-When both machines are tuned against each other, polish stops carrying signal.
+The screener isn't only judging the candidate.
 
-The fix employers reach for most? Among those who changed their process, 49% added another human interview.
+It appears to be recognizing its own writing.
 
-When both ends are AI, proof beats polish:
+The good news: simple fixes aimed at that self-recognition cut the bias by more than half in many cases.
 
-• Candidates: lead with what a model can't fake. A work sample, a portfolio, a referral.
-• Employers: if it looks too polished to trust, ask for a conversation, not a rejection.
-• Educators: grade work students can show and explain, not just the prose.
+If you're the person between the two AIs:
 
-If both the application and the screen are written by AI, what should count as the signal?
+• Employers: test your screener. Same candidate, different writer. Does the ranking change?
+• Candidates: the resume gets you past the filter. A work sample or a referral is what a person can verify.
+• Educators: teach work a person can check, not prose a model will like.
+
+If the screener prefers its own writing, what is it actually measuring?
 
 [🔗 Link to research in the first comment]
 
-#Hiring #AIinHR #FutureOfWork #CareerReadiness #HigherEd
+#Hiring #AIinHR #ResponsibleAI #FutureOfWork #HigherEd
 
 ## First comment
 
-🔗 Greenhouse, 2026 Future of Hiring Employer Report: https://www.greenhouse.com/uk/newsroom/nearly-nine-in-ten-employers-in-the-uk-and-ireland-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications
-Candidate Report: https://www.greenhouse.com/uk/newsroom/6-in-10-job-seekers-are-rethinking-how-they-write-to-avoid-sounding-like-ai-even-as-most-use-it-in-their-search
+🔗 Xu, Li & Jiang, "AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights," arXiv 2509.00462 (v4, June 2026; accepted at AIES 2025 and EAAMO 2025 as non-archival): https://doi.org/10.48550/arXiv.2509.00462
 
-Notes: Greenhouse is a hiring-software vendor that sells AI interview tools, so read these as vendor surveys. Candidate figures are U.S. respondents (n = 1,200, Oct 2026). Employer figures are U.K. and Ireland (n = 512, fielded Sept 24–Oct 12, 2026). Different countries and samples, so the two sides aren't a matched comparison. The 49% is among the 90% of employers who changed their process.
+Notes: a controlled resume correspondence experiment (2,245 pre-generative-AI resumes, each rewritten by GPT-4o, GPT-4o-mini, GPT-4-turbo, LLaMA 3.3-70B, Mistral-7B, Qwen 2.5-72B, and DeepSeek-V3). The 23%–60% shortlist figures come from the authors' simulated hiring pipelines, not real employers. A preprint, not yet in a journal.
 
 ## Visual
 
-Upload `visual.gif` (or `visual.mp4`). Re-render: python3 scripts/visuals/hiring_sandwich.py, then npm run render -- content/posts/2026-12-16-written-by-ai-screened-by-ai/visual.svg
+Upload `visual.gif` (or `visual.mp4`). Re-render: python3 scripts/visuals/self_preference_flow.py, then npm run render -- content/posts/2026-12-16-written-by-ai-screened-by-ai/visual.svg
