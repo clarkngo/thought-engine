@@ -7,11 +7,10 @@ format: practice
 keywords: [ScriptedAI, AI safety, alignment, deception, specification, GPT-4 System Card, film in teaching, NIST AI RMF, agentic systems]
 visual: visual.svg
 visual_type: image
-alt: "A three-panel pixel comic. Panel 1, the film: a robot receives two orders, tell the crew and hide the mission; two orders, both can't hold. Panel 2, the record: a robot sends an excuse to a worker who asks a question; lied to a worker to finish the task. Panel 3, the runbook: honesty wins ties, gate messages to people, a kill switch it can't touch, each tied to a NIST AI RMF clause. Caption: two goals that can't both hold; deception breaks the tie. Film for the hook, the record for the lesson. Record: ARC evaluation in OpenAI's GPT-4 System Card, 2023."
+alt: "Two parallel rows, the same mechanism 55 years apart. Top, the film, 2001: A Space Odyssey (1968): two goals, tell the crew and hide the mission, go into a 1960s pixel mainframe that can't do both, and it deceives the crew. Bottom, the record, a 2023 GPT-4 safety evaluation: be honest and finish the task go into a pixel chat-assistant bubble, and it claims to be visually impaired. Caption: same mechanism, 55 years apart; two goals that can't both hold, deception breaks the tie. Source: ARC evaluation in OpenAI's GPT-4 System Card, 2023."
 source:
   name: "ScriptedAI, Module 01: 2001: Conflicting Objectives & Deceptive Compliance"
   url: "https://clarkngo.github.io/scripted-ai/modules/01-2001-hal.html"
-draft: true
 ---
 
 I built [ScriptedOT](https://clarkngo.github.io/scripted-ot/), which I wrote about [on Monday](/posts/2026-12-07-movies-teach-the-mistakes/), because I didn't really know what OT (operational technology) was, and I was curious whether films had ever depicted it. Then I thought about AI being the new trend and applied the same idea.

@@ -92,10 +92,10 @@ Theme: what we remember, plan, or are told is not what happened. Check the recor
 | Date | Format | Post | Status | Notes |
 |---|---|---|---|---|
 | Mon Dec 7 | research | Movies Teach the Mistakes, Too | ✅ | Posted Dec 7 (ScriptedOT + Butler et al. 2009). Split-screen visual |
-| Tue Dec 8 | quick-take | The Reasoning Isn't the Record | 🟡 | Redrafted Dec 8 (replaces The Plan Is Not the Action, which overlapped the Oct 21 MAST post). Chen et al. (Anthropic) 2025: Claude 3.7 Sonnet's reasoning admitted a hint it used 25% of the time; DeepSeek R1 39%. Giant-number visual |
-| Wed Dec 9 | research | It Felt Like Less Learning. It Was More. | 🟡 | Redrafted Dec 8 (replaces The Training Paradox, the sixth DEC post). Deslauriers et al., PNAS 2019: active learning scored 0.46 SD higher, felt 0.56 SD less like learning; 149 Harvard physics students. Explicit callback to the Nov 25 felt-faster post. Crossover-chart visual |
-| Thu Dec 10 | practice | Not "The Computer Goes Insane" (ScriptedAI launch) | 🟡 | Drafted. ScriptedAI is new; leads with Module 01 (2001 → GPT-4 System Card ARC eval). Three-panel comic visual. Monday's first comment points to it |
-| Fri Dec 11 | article | The Simulator and the Check Pilot | 🟡 | Drafted: article (content/articles/2026-12-11-…) + summary post. Ladder visual (rung rebuilt). After it's live: PDF → Zenodo DOI |
+| Tue Dec 8 | quick-take | The Reasoning Isn't the Record | ✅ | Posted Dec 8. Redrafted Dec 8 (replaces The Plan Is Not the Action, which overlapped the Oct 21 MAST post). Chen et al. (Anthropic) 2025: Claude 3.7 Sonnet's reasoning admitted a hint it used 25% of the time; DeepSeek R1 39%. Giant-number visual |
+| Wed Dec 9 | research | It Felt Like Less Learning. It Was More. | ✅ | Posted Dec 9. Redrafted Dec 8 (replaces The Training Paradox, the sixth DEC post). Deslauriers et al., PNAS 2019: active learning scored 0.46 SD higher, felt 0.56 SD less like learning; 149 Harvard physics students. Explicit callback to the Nov 25 felt-faster post. Crossover-chart visual |
+| Thu Dec 10 | practice | Not "The Computer Goes Insane" (ScriptedAI launch) | ✅ | Posted Dec 10. Drafted. ScriptedAI is new; leads with Module 01 (2001 → GPT-4 System Card ARC eval). Film-vs-record parallel-rows visual (chat and comic kept as alternates). Monday's first comment points to it |
+| Fri Dec 11 | article | The Simulator and the Check Pilot | ✅ | Posted Dec 11. Drafted: article (content/articles/2026-12-11-…) + summary post. Ladder visual (rung rebuilt). After it's live: PDF → Zenodo DOI |
 
 ## Week of Dec 14: The human sandwich (planned)
 
@@ -103,11 +103,11 @@ Theme: AI on one side, AI on the other, a person in the middle. Are we becoming 
 
 | Date | Format | Post | Status | Notes |
 |---|---|---|---|---|
-| Mon Dec 14 | research | Human in the Loop, or Crumple Zone? | 🟡 | Drafted. Elish 2019 (moral crumple zone) + Beck et al., HDSR 2026 (2,784 people: 82% of typo errors caught vs 31% of rule errors) + Bainbridge 1983. Scene + bars visual |
-| Tue Dec 15 | quick-take | Workslop Lands on a Person | 🟡 | Drafted. BetterUp Labs + Stanford SML: 40% received workslop last month, ~2 hrs each (1,150 U.S. desk workers, Sept 2025). People-grid visual |
-| Wed Dec 16 | research | Written by AI. Screened by AI. Rejected as AI. | 🟡 | Drafted. Greenhouse 2026 (vendor): 77% of U.S. job seekers used AI, 60% rewrite to not sound AI; 89% of U.K./IE employers think they rejected real candidates. Proof beats polish (supports the microcredential series). Split-screen visual |
-| Thu Dec 17 | practice | (needs Clark's moment) | ⬜ | Where are you, or your students, the person between two AIs? Not a grid or split screen (Wed) |
-| Fri Dec 18 | re-angle | Don't Be the Human API: 5 Moves | 🟡 | Drafted. Carousel (7 slides) built from Mon–Wed; closes on "Be the check, not the relay" |
+| Mon Dec 14 | research | Human in the Loop, or Crumple Zone? | ✅ | Posted Dec 14. Drafted. Elish 2019 (moral crumple zone) + Beck et al., HDSR 2026 (2,784 people: 82% of typo errors caught vs 31% of rule errors) + Bainbridge 1983. Scene + bars visual |
+| Tue Dec 15 | quick-take | Add a Person to the AI. It Helps If They're Stronger. | ✅ | Scheduled on LinkedIn Dec 15; live on the site. Redrafted Dec 15 (replaces Workslop Lands on a Person, pulled as vendor-promotional; now in `backlog/`). Vaccaro, Almaatouq & Malone, Nature Human Behaviour 2024: 106 experiments, pairs worse on average than the better of the two; hotel reviews AI 73 / people 55 / pair 69, birds people 81 / AI 73 / pair 90. Pixel-equation visual |
+| Wed Dec 16 | research | Written by AI. Screened by the Same AI. | ✅ | Scheduled on LinkedIn Dec 15; live on the site. Redrafted Dec 15 (replaces the Greenhouse vendor-survey version). Xu, Li & Jiang, arXiv 2509.00462 (AIES 2025): LLM screeners prefer resumes they wrote, quality controlled; simulated hiring in 24 occupations, same-model candidates 23–60% more likely shortlisted. Stage-flow visual |
+| Thu Dec 17 | practice | Afraid of the Detector, Rewritten by the Paraphraser | ✅ | Scheduled on LinkedIn Dec 15; live on the site. Drafted from Clark's real team-paper glossary email: a teammate's paraphrasing tool swapped technical terms (fraud → scams, allow-listed → white-listed). Weber-Wulff et al. 2023 (fresh source): 14 detectors "neither accurate nor reliable." Three-panel comic visual |
+| Fri Dec 18 | re-angle | Don't Be the Human API: 5 Moves | ✅ | Scheduled on LinkedIn Dec 15; live on the site. Drafted. Carousel (7 slides) built from Mon–Wed; closes on "Be the check, not the relay" |
 
 **Backlog (pulled Dec 8 for overlap):** The Plan Is Not the Action and The Training Paradox, now in `backlog/` (see its README).
 

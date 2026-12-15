@@ -16,7 +16,6 @@ related:
   - 2026-11-18-simulator-then-check-pilot
   - 2026-11-19-ai-check-pilot-not-detector
   - 2026-11-20-what-makes-a-simulator-train
-draft: true
 ---
 
 ## The first rung is thinning

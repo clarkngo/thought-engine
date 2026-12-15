@@ -16,7 +16,6 @@ sources:
     url: "https://doi.org/10.17351/ests2019.260"
   - name: "Bainbridge, Ironies of Automation, Automatica (1983)"
     url: "https://doi.org/10.1016/0005-1098(83)90046-8"
-draft: true
 ---
 
 "Human in the loop" sounds like a safety feature. Sometimes it's a crumple zone.

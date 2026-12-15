@@ -1,34 +1,34 @@
 ---
-title: "Written by AI. Screened by AI. Rejected as AI."
-description: "77% of U.S. job seekers used AI in their search, 60% now rewrite to avoid sounding like AI, and 89% of U.K. and Irish employers believe they've turned away real candidates as fake. When both ends are machines, the human signal gets lost in the middle."
+title: "Written by AI. Screened by the Same AI."
+description: "AI resume screeners favored resumes written by the same AI, even with content quality controlled. In simulated hiring across 24 occupations, candidates using the screener's own model were 23% to 60% more likely to be shortlisted than equally qualified people who wrote their own."
 date: 2026-12-16
 pillar: "Higher Education & Pedagogy"
 format: research
-keywords: [hiring, AI in recruiting, job seekers, applicant screening, proof of work, career readiness, Greenhouse]
+keywords: [hiring, AI in recruiting, resume screening, self-preference bias, LLM evaluators, AI fairness, career readiness]
 visual: visual.svg
 visual_type: image
-alt: "Split screen with a pile of applications in the middle. Left, candidates: a pixel student and a robot that writes; 77% of U.S. job seekers used AI in their search, and 60% changed or considered changing how they write so it isn't mistaken for AI. Right, employers: a robot that screens and a pixel hiring manager; 89% of U.K. and Irish employers believe they've turned away real candidates whose applications seemed fake or AI-generated. A red REJECTED stamp lands on the pile. Source: Greenhouse 2026 Future of Hiring candidate and employer reports."
-sources:
-  - name: "Greenhouse, 2026 Future of Hiring Candidate Report (press release, Oct 2026)"
-    url: "https://www.greenhouse.com/uk/newsroom/6-in-10-job-seekers-are-rethinking-how-they-write-to-avoid-sounding-like-ai-even-as-most-use-it-in-their-search"
+alt: "A stage flow. Three resumes for the same equally qualified candidate, one written by the person, one by a different AI, one by the same AI as the screener, go into a pixel screening robot. Only the resume written by the screener's own model lands on the shortlist. Caption: candidates using the screener's own model were 23% to 60% more likely to be shortlisted than equally qualified people who wrote their own. Source: Xu, Li and Jiang, AI Self-preferencing in Algorithmic Hiring, AIES 2025."
 source:
-  name: "Greenhouse, 2026 Future of Hiring Employer Report (press release, Nov 2026)"
-  url: "https://www.greenhouse.com/uk/newsroom/nearly-nine-in-ten-employers-in-the-uk-and-ireland-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications"
-draft: true
+  name: "Xu, Li & Jiang, AI Self-preferencing in Algorithmic Hiring: Empirical Evidence and Insights (arXiv 2509.00462; AIES 2025)"
+  url: "https://doi.org/10.48550/arXiv.2509.00462"
 ---
 
-Job seekers now write for two readers: the bot that screens them, and the human who suspects them of being a bot.
+Job seekers use AI to write their resumes. Employers use AI to screen them. What happens when it's the same AI?
 
-Greenhouse surveyed both sides this fall. On the [candidate side](https://www.greenhouse.com/uk/newsroom/6-in-10-job-seekers-are-rethinking-how-they-write-to-avoid-sounding-like-ai-even-as-most-use-it-in-their-search) (1,200 U.S. job seekers), 77% used AI in their search in the past year. Yet 60% have changed, or considered changing, how they write so their application isn't mistaken for AI. And 81% were rejected in the past year without speaking to anyone, human or AI.
+[Xu, Li, and Jiang](https://doi.org/10.48550/arXiv.2509.00462) tested it. They took 2,245 human-written resumes from before generative AI, had several large language models (GPT-4o, DeepSeek-V3, LLaMA, Qwen and others) rewrite each one for the same candidate, then asked the models to pick between pairs.
 
-On the [employer side](https://www.greenhouse.com/uk/newsroom/nearly-nine-in-ten-employers-in-the-uk-and-ireland-believe-theyve-turned-away-real-candidates-as-ai-floods-job-applications) (512 recruiters and hiring managers in the U.K. and Ireland), 89% believe they've turned away real candidates because their applications seemed fake or AI-generated. 87% have seen applicants try new ways past screening, from claiming skills they don't have to hiding text meant for AI reviewers.
+The models consistently preferred resumes they had written themselves, over human-written versions and over other models' versions. That held even after the researchers controlled for content quality. The gap was largest against human-written resumes.
 
-This is the human sandwich in hiring. AI writes, AI screens, and the person in the middle (the actual candidate) gets lost. The two machines are tuned against each other, so polish stops carrying signal. Notice the fix employers reach for most: among those who changed their process, 49% added another human interview.
+Then they simulated hiring pipelines across 24 occupations. Candidates who used the same model as the screener were **23% to 60% more likely to be shortlisted** than equally qualified applicants who wrote their own resumes. The disadvantage was largest in business fields like sales and accounting.
 
-**When both ends are AI, proof beats polish:**
+The uncomfortable part: the screener isn't only judging the candidate. The authors tie the bias to the models' ability to recognize their own text. The authors warn of a possible "lock-in," where the style the dominant model favors becomes the style everyone must write in.
 
-- **Candidates:** lead with what a model can't fake. A work sample, a portfolio, a referral, a conversation.
-- **Employers:** if an application seems too polished to trust, ask for a short conversation or a work sample instead of rejecting it.
-- **Educators:** grade the work students can show and explain, not just the prose they turn in. That's the signal hiring is now looking for.
+It isn't fixed in place. Simple interventions aimed at the models' ability to recognize their own text cut the bias by more than half in many cases.
 
-If both the application and the screen are written by AI, what should count as the signal?
+**What this means if you're between the two AIs:**
+
+- **Employers:** test your screener for self-preference before you trust its shortlist. Same candidate, different writer: does the ranking change?
+- **Candidates:** the resume gets you past the filter. A work sample, a portfolio, or a referral is what a person can verify.
+- **Educators:** teach students to show work a person can check, not just prose a model will like.
+
+If the screener prefers its own writing, what is it actually measuring?

@@ -10,7 +10,6 @@ from five_moves import actor, bubble, scene_card, text_lines
 from handoff import ROBOT
 from people import CHECK, CODE, PROFESSOR, QUESTION, STEPS, STUDENT
 from pixel import ACCENT, ALERT, INK, document, sprite
-from workslop_grid import SLOP
 
 OUT = Path(__file__).resolve().parents[2] / "content/posts/2026-12-18-dont-be-the-human-api/slides"
 GRAY = "#5d6470"
@@ -31,10 +30,10 @@ def footer(n):
 
 # (title lines, scene, evidence lines, source)
 MOVES = [
-    (["Don't forward what", "you didn't read."],
-     actor(ROBOT, 190) + sprite(SLOP, 420, 450, 16) + actor(STUDENT, 650),
-     ["40% of U.S. desk workers received AI workslop", "last month: content that looks good but lacks", "substance. Each took about 2 hours to resolve."],
-     "BetterUp Labs + Stanford Social Media Lab (2025). 1,150 workers, self-reported."),
+    (["Check where you're", "stronger than the AI."],
+     actor(ROBOT, 190) + actor(STUDENT, 650) + bubble(CHECK, 790),
+     ["Across 106 experiments, human + AI pairs did", "worse on average than the better of the two.", "They won where the person was stronger."],
+     "Vaccaro, Almaatouq &amp; Malone, Nature Human Behaviour (2024). Meta-analysis."),
     (["Review the judgment,", "not the typos."],
      actor(PROFESSOR, 190) + bubble(CHECK, 330) + actor(ROBOT, 650) + bubble(QUESTION, 790),
      ["People checking an AI's figures caught 82% of", "swapped-digit typos, but only 31% of errors that", "needed an understanding of the rules."],
@@ -49,8 +48,8 @@ MOVES = [
      "Elish, Engaging Science, Technology, and Society (2019); the advice is mine"),
     (["Show proof a bot", "can't fake."],
      actor(STUDENT, 190) + bubble(CODE, 330) + actor(PROFESSOR, 650) + bubble(CHECK, 790),
-     ["89% of U.K. and Irish employers believe they've", "turned away real candidates as fake or AI.", "A work sample or a conversation cuts through."],
-     "Greenhouse 2026 Future of Hiring (vendor survey); the last line is my read"),
+     ["AI resume screeners favored resumes written by", "the same AI, even with quality controlled.", "A work sample or a conversation cuts through."],
+     "Xu, Li &amp; Jiang, arXiv 2509.00462 (AIES 2025); the last line is my read"),
 ]
 
 

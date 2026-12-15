@@ -11,7 +11,6 @@ alt: "A crossover chart. Two axes: felt like learning, and test of learning. The
 source:
   name: "Deslauriers, McCarty, Miller, Callaghan & Kestin, Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom, PNAS (2019)"
   url: "https://doi.org/10.1073/pnas.1821936116"
-draft: true
 ---
 
 Students learned more in the class they rated lower.
