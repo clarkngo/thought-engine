@@ -294,3 +294,22 @@ main { padding-block: 32px 64px; }
 .source-uses { margin: 8px 0 0; padding-left: 18px; font-size: 0.92rem; }
 .source-uses li { margin: 2px 0; }
 .source-uses time { color: var(--muted); }
+
+/* Carousel slide viewer (posts and articles with slides/slide-N.svg) */
+.slides { position: relative; }
+.slides-track {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  border: 1px solid var(--line); border-radius: var(--radius); scrollbar-width: none;
+}
+.slides-track::-webkit-scrollbar { display: none; }
+.slides-track:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.slides-track img { flex: 0 0 100%; width: 100%; height: auto; scroll-snap-align: start; display: block; }
+.slides-nav { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: .6rem; }
+.slides-nav button {
+  font: inherit; font-weight: 700; padding: .35rem .9rem; cursor: pointer;
+  background: none; color: var(--accent); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.slides-nav button:hover:not(:disabled) { border-color: var(--accent); }
+.slides-nav button:disabled { opacity: .35; cursor: default; }
+.slides-count { font-variant-numeric: tabular-nums; min-width: 4.5em; text-align: center; }
+@media print { .slides-track { display: block; overflow: visible; } .slides-track img { break-inside: avoid; margin-bottom: 1rem; } .slides-nav { display: none; } }

@@ -76,6 +76,8 @@ export default function (eleventyConfig) {
     for (const folder of contentFolders(section)) {
       if (isProduction && isDraftFolder(section, folder)) continue;
       eleventyConfig.addPassthroughCopy(`content/${section}/${folder}/*.{gif,png,jpg,jpeg,webp,svg,mp4,webm,pdf}`);
+      // Carousel slides (slides/slide-N.svg) feed the on-page slide viewer.
+      eleventyConfig.addPassthroughCopy(`content/${section}/${folder}/slides/*.svg`);
     }
     // linkedin.md holds the copy-paste LinkedIn text; it isn't a site page.
     eleventyConfig.ignores.add(`content/${section}/*/linkedin.md`);
@@ -111,6 +113,13 @@ export default function (eleventyConfig) {
 
   // Folder name of a post/article (fileSlug drops the date prefix, so it can't be used to match `related`).
   eleventyConfig.addFilter("folder", (inputPath) => path.basename(path.dirname(inputPath)));
+  // Carousel slide files beside a post or article, in slide order (slide-2 before slide-10).
+  eleventyConfig.addFilter("slideFiles", (inputPath) => {
+    const dir = path.join(path.dirname(inputPath), "slides");
+    if (!existsSync(dir)) return [];
+    const num = (f) => Number((f.match(/(\d+)/) || [0, 0])[1]);
+    return readdirSync(dir).filter((f) => /^slide-\d+\.svg$/.test(f)).sort((a, b) => num(a) - num(b));
+  });
   eleventyConfig.addFilter("head", (items, n) => items.slice(0, n));
   // Number of distinct posts/articles that cite at least one source.
   eleventyConfig.addFilter("citingCount", (sources) => new Set(sources.flatMap((s) => s.uses.map((u) => u.url))).size);
