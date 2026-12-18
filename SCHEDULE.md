@@ -113,6 +113,20 @@ Theme: AI on one side, AI on the other, a person in the middle. Are we becoming 
 
 **Next article candidate (January):** the microcredential series (Nov 30–Dec 4), e.g. "What a University Adds to an Industry Badge" (UPCEA fit; supports CityU's supplement-course plan).
 
+## Week of Dec 21: The 4Ds of AI fluency
+
+Theme: one D a day from the 4D AI Fluency Framework (Rick Dakan & Joseph Feller, with Anthropic, 2025; CC BY-NC-SA 4.0): Delegation, Description, Discernment, Diligence. Clark's angle: how would you *show* each? (supports the badge question without naming it). All sources independent and unused before this week. Christmas week, posting all five days.
+
+| Date | Format | Post | Status | Notes |
+|---|---|---|---|---|
+| Mon Dec 21 | research | The First D Is Delegation. The Frontier Is Jagged. | ✅ | Scheduled on LinkedIn Dec 18; live on the site. Drafted. Dell'Acqua et al., HBS WP 24-013 (758 consultants, preregistered): inside the frontier +12.2% tasks, 25.1% faster; one task outside, 19% less likely correct. Jagged-frontier visual + 4D tracker |
+| Tue Dec 22 | quick-take | Discernment: When the AI Was Wrong, Experts Fell to 45% | ✅ | Scheduled on LinkedIn Dec 18; live on the site. Drafted. Dratsch et al., Radiology 2023 (27 radiologists, purported AI): correct 79.7→19.8% (inexperienced), 82.3→45.5% (very experienced). Dumbbell visual |
+| Wed Dec 23 | research | Description: It Passed the Tests. It Still Wasn't What You Asked For. | ✅ | Scheduled on LinkedIn Dec 18; live on the site. Drafted. Wang, Yang, Lieret et al., arXiv 2608.12355 (CMU/Stanford/Princeton/UIUC position paper): 57% of test-passing SWE-bench patches differed in function from the reference fix (two AI judges). Patch-grid visual |
+| Thu Dec 24 | practice | Diligence: AI Helped Me Gather. My Name Went on the Briefing. | ✅ | Scheduled on LinkedIn Dec 18; live on the site. Drafted from Clark's briefing work (first responders, maritime); personal and institutional details left out. Adams et al., J. Exp. Criminology (preregistered RCT, 85 officers, 755 reports): AI report writing saved no significant time. Gather→Verify→Publish stage-flow visual |
+| Fri Dec 25 | re-angle | The 4Ds of AI Fluency, and How You'd Show Each | ✅ | Scheduled on LinkedIn Dec 18; live on the site. Drafted. 6-slide carousel: task map, spec, error caught, record. Christmas greeting in the post |
+
+**Next article candidates (January):** the microcredential series ("What a University Adds to an Industry Badge"), now strengthened by the 4Ds as the frame for what a credential should show; or the human-sandwich week.
+
 ## Practice-post prompts (pick one, reply in a few sentences)
 
 - A question a student asked this term that the textbook or syllabus didn't answer well.
