@@ -303,6 +303,7 @@ main { padding-block: 32px 64px; }
 }
 .slides-track::-webkit-scrollbar { display: none; }
 .slides-track:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.slides-track { cursor: e-resize; -webkit-tap-highlight-color: transparent; }
 .slides-track img { flex: 0 0 100%; width: 100%; height: auto; scroll-snap-align: start; display: block; }
 .slides-nav { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: .6rem; }
 .slides-nav button {

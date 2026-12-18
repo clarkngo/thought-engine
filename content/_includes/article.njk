@@ -36,7 +36,7 @@ layout: base.njk
     {%- set slideList = page.inputPath | slideFiles if carousel else [] -%}
     {% if slideList.length %}
     <div class="slides" data-slides>
-      <div class="slides-track" tabindex="0" aria-label="Carousel, {{ slideList.length }} slides. Use the arrow keys or swipe.">
+      <div class="slides-track" tabindex="0" aria-label="Carousel, {{ slideList.length }} slides. Use the arrow keys, swipe, or tap the left or right side.">
         {% for f in slideList %}<img src="slides/{{ f }}" alt="{% if loop.first %}{{ alt }}{% else %}Slide {{ loop.index }} of {{ slideList.length }}{% endif %}" loading="{{ 'eager' if loop.first else 'lazy' }}" width="1080" height="1080">{% endfor %}
       </div>
       <div class="slides-nav" data-pagefind-ignore>
