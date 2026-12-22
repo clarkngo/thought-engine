@@ -127,6 +127,20 @@ Theme: one D a day from the 4D AI Fluency Framework (Rick Dakan & Joseph Feller,
 
 **Next article candidates (January):** the microcredential series ("What a University Adds to an Industry Badge"), now strengthened by the 4Ds as the frame for what a credential should show; or the human-sandwich week.
 
+## Week of Dec 28: Learning to use AI vs. understanding it
+
+Theme: every AI company now teaches AI, mostly how to use its tools; courses on how AI works mostly assume you code. The thin corner, understanding for people with no background, is where a complementary course belongs (supports the plan without naming it). Independent sources only: the courses are the subject, not the evidence. Full week, including New Year's Day.
+
+| Date | Format | Post | Status | Notes |
+|---|---|---|---|---|
+| Mon Dec 28 | research | Every AI Company Teaches AI. Few Teach Beginners How It Works. | ✅ | Scheduled on LinkedIn Dec 22; live on the site. Long & Magerko, CHI 2020 (definition; 2020 syllabi aimed at CS majors) + Clark's read of five providers' course pages (Dec 2026). Course-map visual |
+| Tue Dec 29 | quick-take | The EU Still Requires AI Literacy Efforts. It No Longer Requires a Level. | ✅ | Scheduled on LinkedIn Dec 22; live on the site. AI Act Art. 4: 2024 "ensure… a sufficient level" → Reg. (EU) 2026/1744 (OJ 24 Jul 2026) "support… does not require… any specific level". Redline visual |
+| Wed Dec 30 | research | The Less People Understand AI, the More They Want to Use It. | ✅ | Scheduled on LinkedIn Dec 22; live on the site. Tully, Longoni & Appel, J. Marketing 2025: lower literacy → more receptive (27 countries + 6 preregistered studies); 63.8% predicted the opposite; mechanism: magic/awe. Caveat: correlational; Inouzhe 2026 preprint reanalysis. Split-screen visual |
+| Thu Dec 31 | practice | (scheduled on LinkedIn by Clark; no site draft) | ⚪ | Not on the site: no draft here. Original prompt: Someone with no background who finished a short AI course and still didn't understand something basic, or a question that showed the gap. Visual: not a split screen (Wed) |
+| Fri Jan 1 | re-angle | Five Questions a Beginner's AI Course Should Answer | ✅ | Scheduled on LinkedIn Dec 22; live on the site. 7-slide carousel on Long & Magerko's five themes; evidence callbacks to Dec 21, 22, 29, 30 named on each slide. Happy New Year |
+
+**Article (January):** "What a University Adds to an Industry Badge" now combines the microcredential series, the 4Ds week, and this week: complement the vendor courses, don't compete with them.
+
 ## Practice-post prompts (pick one, reply in a few sentences)
 
 - A question a student asked this term that the textbook or syllabus didn't answer well.
@@ -136,4 +150,4 @@ Theme: one D a day from the 4D AI Fluency Framework (Rick Dakan & Joseph Feller,
 
 ## Next article check
 
-Last article: Nov 13 (Performance Is Not Learning). Next check: when 2–3 posts share a theme (the Nov 16–18 simulator series likely qualifies), around Dec 11, or after a strong comment debate.
+Last article: Dec 11 (The Simulator and the Check Pilot). Next due around mid-January; candidate above (Week of Dec 28).
