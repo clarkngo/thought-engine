@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "the-seams-are-the-system",
+    "title": "The Seams Are the System",
+    "blurb": "AI systems rarely fail inside one agent. They fail at the handoffs, and the defenses that work are the boring ones.",
+    "posts": [
+      "2026-10-21-agents-dont-fail-handoffs-do",
+      "2026-10-22-hugging-face-boring-defenses"
+    ]
+  },
+  {
+    "slug": "higher-ed-and-ai",
+    "title": "Higher Ed and AI: The Problem, Then What Helps",
+    "blurb": "AI can make students better at practice and worse at the exam. Then: what the courses that got it right did differently.",
+    "posts": [
+      "2026-10-26-better-at-practice-worse-at-the-exam",
+      "2026-10-27-only-five-percent-transformed",
+      "2026-10-28-same-ai-opposite-results",
+      "2026-10-29-create-comes-first",
+      "2026-10-30-five-moves-for-teaching-with-ai"
+    ]
+  },
+  {
+    "slug": "the-tool-worked",
+    "title": "The Tool Worked. Did Anything Change?",
+    "blurb": "Chatbots that move registration but not graduation, guardrails students switch off, strategies nobody measures, and the course that moved assessment to the explanation.",
+    "posts": [
+      "2026-11-02-chatbot-worked-outcomes-didnt-move",
+      "2026-11-03-guardrails-have-an-off-switch",
+      "2026-11-04-teach-verification-not-syntax",
+      "2026-11-05-the-bottleneck-moved",
+      "2026-11-06-strategy-without-measurement"
+    ]
+  },
+  {
+    "slug": "confidence-and-the-first-job",
+    "title": "Confidence and the First Job",
+    "blurb": "AI replaces what we teach and complements what the first job taught. Confidence in AI, confidence in yourself, and where faculty and students disagree.",
+    "posts": [
+      "2026-11-09-what-the-first-job-taught",
+      "2026-11-10-confidence-is-the-variable",
+      "2026-11-11-faculty-confident-students-not",
+      "2026-11-12-start-small"
+    ]
+  },
+  {
+    "slug": "ai-job-simulators",
+    "title": "AI Job Simulators",
+    "blurb": "If the first job stops giving juniors their reps, simulate the job. But the simulator was never the training; the feedback and the supervised first flights are.",
+    "posts": [
+      "2026-11-16-practice-without-feedback",
+      "2026-11-17-rehearse-the-conflict",
+      "2026-11-18-simulator-then-check-pilot",
+      "2026-11-19-ai-check-pilot-not-detector",
+      "2026-11-20-what-makes-a-simulator-train"
+    ]
+  },
+  {
+    "slug": "the-ai-honesty-penalty",
+    "title": "The AI Honesty Penalty",
+    "blurb": "We ask people to disclose AI use, then penalize them for it, so they hide it.",
+    "posts": [
+      "2026-11-23-the-ai-honesty-penalty",
+      "2026-11-24-managers-hide-it-most",
+      "2026-11-25-felt-faster-was-slower"
+    ]
+  },
+  {
+    "slug": "microcredentials",
+    "title": "Microcredentials for the AI Layoff Era",
+    "blurb": "Layoff reasons shift with the story, but displaced workers still have to choose what to learn. Which credentials pay, which ones employers hire on, and how to tell.",
+    "posts": [
+      "2026-11-30-the-layoff-reason-changed",
+      "2026-12-01-the-first-credential-pays",
+      "2026-12-02-before-you-pay-for-a-microcredential",
+      "2026-12-03-employers-say-hiring-says",
+      "2026-12-04-credit-makes-it-count"
+    ]
+  },
+  {
+    "slug": "the-story-vs-the-record",
+    "title": "The Story vs. the Record",
+    "blurb": "What we remember, plan, or are told is not what happened. Check the record.",
+    "posts": [
+      "2026-12-07-movies-teach-the-mistakes",
+      "2026-12-08-the-reasoning-isnt-the-record",
+      "2026-12-09-felt-like-less-learning",
+      "2026-12-10-scripted-ai"
+    ]
+  },
+  {
+    "slug": "the-human-sandwich",
+    "title": "The Human Sandwich",
+    "blurb": "AI on one side, AI on the other, a person in the middle. The risk is carrying the blame and the cleanup without the control.",
+    "posts": [
+      "2026-12-14-the-crumple-zone",
+      "2026-12-15-the-pair-did-worse",
+      "2026-12-16-written-by-ai-screened-by-ai",
+      "2026-12-17-afraid-of-the-detector",
+      "2026-12-18-dont-be-the-human-api"
+    ]
+  },
+  {
+    "slug": "the-4ds-of-ai-fluency",
+    "title": "The 4Ds of AI Fluency",
+    "blurb": "One D a day from Dakan and Feller's framework: Delegation, Description, Discernment, Diligence. And how you would show each.",
+    "posts": [
+      "2026-12-21-delegation-the-jagged-frontier",
+      "2026-12-22-discernment-when-the-ai-is-wrong",
+      "2026-12-23-description-it-passed-the-tests",
+      "2026-12-24-diligence-my-name-on-the-briefing",
+      "2026-12-25-the-4ds-how-to-show-each"
+    ]
+  },
+  {
+    "slug": "using-vs-understanding",
+    "title": "Learning to Use AI vs. Understanding It",
+    "blurb": "Every AI company teaches its tools. Few teach beginners how AI works, and the less people understand it, the more magical it seems.",
+    "posts": [
+      "2026-12-28-few-teach-how-it-works",
+      "2026-12-29-training-required-level-not",
+      "2026-12-30-less-understanding-more-eager",
+      "2027-01-01-five-questions-before-the-tool"
+    ]
+  }
+]

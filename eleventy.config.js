@@ -113,6 +113,26 @@ export default function (eleventyConfig) {
 
   // Folder name of a post/article (fileSlug drops the date prefix, so it can't be used to match `related`).
   eleventyConfig.addFilter("folder", (inputPath) => path.basename(path.dirname(inputPath)));
+  // Series (content/_data/series.json): a series' posts in order, skipping any not in this build (drafts in production).
+  eleventyConfig.addFilter("seriesItems", (entry, posts) => {
+    const byFolder = new Map(posts.map((p) => [path.basename(path.dirname(p.inputPath)), p]));
+    return (entry?.posts || []).map((f) => byFolder.get(f)).filter(Boolean);
+  });
+  // The series a post folder belongs to, if any.
+  eleventyConfig.addFilter("seriesOf", (folder, seriesList) => (seriesList || []).find((s) => s.posts.includes(folder)));
+  // For a post folder: its series, the series' built posts, its 1-based part number, and its neighbors.
+  eleventyConfig.addFilter("seriesNav", (folder, seriesList, posts) => {
+    const entry = (seriesList || []).find((s) => s.posts.includes(folder));
+    if (!entry) return null;
+    const byFolder = new Map(posts.map((p) => [path.basename(path.dirname(p.inputPath)), p]));
+    const items = entry.posts.map((f) => byFolder.get(f)).filter(Boolean);
+    const i = items.findIndex((p) => path.basename(path.dirname(p.inputPath)) === folder);
+    if (i < 0) return null;
+    return { entry, total: items.length, part: i + 1, prev: items[i - 1], next: items[i + 1] };
+  });
+  // Articles whose `related:` list includes any of these post folders.
+  eleventyConfig.addFilter("articlesFor", (folders, articles) =>
+    articles.filter((a) => (a.data.related || []).some((f) => folders.includes(f))));
   // Carousel slide files beside a post or article, in slide order (slide-2 before slide-10).
   eleventyConfig.addFilter("slideFiles", (inputPath) => {
     const dir = path.join(path.dirname(inputPath), "slides");

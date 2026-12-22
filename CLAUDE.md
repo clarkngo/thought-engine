@@ -88,6 +88,7 @@ draft: true                                    # remove when the visual is commi
 - For a carousel, set `visual` to the cover image and `carousel` to the PDF.
 - **Sources page:** `/sources/` lists every cited work (list, filter, and a map), built by `scripts/lib/sources.mjs` from `source`/`sources`, article reference lists, the first comment in `linkedin.md`, and external links in the body. Prefer DOI links so the same work merges across posts.
 - **Overlap check before drafting:** `npm run sources -- <author, title, or DOI>` shows every post that already cites it, or says it's fresh.
+- **Shelf (series):** `/shelf/` shows each themed week as a book, built from `content/_data/series.json` (slug, title, one-line blurb, and the week's post folder names in order). When you plan a new themed week, add its entry there; posts in a series get a "Part N of M" strip and previous/next links. Drafts are skipped in production, so a planned week's book appears as its posts go live.
 - Keep `draft: true` until the real visual file exists. Drafts show locally but are left out of the live site.
 - Preview locally with `npm start` (http://localhost:8080/thought-engine/).
 - Statistics must come from the primary source. If a number is derived (e.g. summing a paper's sub-percentages), say so in the first comment.

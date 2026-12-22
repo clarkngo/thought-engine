@@ -1,0 +1,41 @@
+---
+layout: base.njk
+pagination:
+  data: series
+  size: 1
+  alias: s
+permalink: "/shelf/{{ s.slug }}/"
+eleventyComputed:
+  title: "{{ s.title }}"
+  description: "{{ s.blurb }}"
+---
+{% from "visual.njk" import visual %}
+{%- set items = s | seriesItems(collections.posts) -%}
+{%- set folders = s.posts -%}
+<section class="intro">
+  <p class="meta"><a href="/shelf/">Shelf</a> · Series · {{ items.length }} posts{% if items.length %} · {{ items[0].date | readableDate }}{% endif %}</p>
+  <h1>{{ s.title }}</h1>
+  <p>{{ s.blurb }}</p>
+</section>
+
+<ol class="series-posts">
+  {%- for post in items -%}
+  <li>
+    <a href="{{ post.url }}">
+      {% if post.data.visual %}<div class="series-thumb">{{ visual(post) | safe }}</div>{% endif %}
+      <div>
+        <span class="meta">Part {{ loop.index }} · {{ post.date | readableDate }}</span>
+        <span class="series-post-title">{{ post.data.title }}</span>
+        <span class="series-blurb">{{ post.data.description }}</span>
+      </div>
+    </a>
+  </li>
+  {%- endfor -%}
+</ol>
+
+{%- set grown = folders | articlesFor(collections.articles) -%}
+{% if grown.length %}
+<p class="part-of">Expanded in the article{% if grown.length > 1 %}s{% endif %} {% for a in grown %}<a href="{{ a.url }}">{{ a.data.title }}</a>{% if not loop.last %}; {% endif %}{% endfor %}.</p>
+{% endif %}
+
+<p class="series-back"><a href="/shelf/">← Back to the shelf</a></p>
