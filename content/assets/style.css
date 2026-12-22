@@ -314,3 +314,93 @@ main { padding-block: 32px 64px; }
 .slides-nav button:disabled { opacity: .35; cursor: default; }
 .slides-count { font-variant-numeric: tabular-nums; min-width: 4.5em; text-align: center; }
 @media print { .slides-track { display: block; overflow: visible; } .slides-track img { break-inside: avoid; margin-bottom: 1rem; } .slides-nav { display: none; } }
+
+/* Shelf (/shelf/): each series is a book spine; articles are thicker volumes. */
+.shelf-label { margin: 2.2rem 0 .8rem; font-size: 1.05rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.shelf {
+  --row: 360px;
+  --plank: 14px;
+  display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0 10px;
+  padding: 0 14px;
+  /* a plank under every row of books */
+  background: repeating-linear-gradient(to bottom, transparent 0 var(--row), var(--text) var(--row) calc(var(--row) + var(--plank)));
+}
+.book {
+  position: relative;
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+  width: var(--w); height: var(--h);
+  margin: calc(var(--row) - var(--h)) 0 var(--plank);
+  padding: 18px 0 12px;
+  color: #fff; text-decoration: none;
+  background: var(--c);
+  border: 3px solid #1b1d21;
+  box-shadow: 6px 0 0 rgba(0, 0, 0, .28);
+  transition: transform .18s steps(3);
+}
+/* two bands near the top and bottom, like a cloth binding */
+.book::before, .book::after { content: ""; position: absolute; left: 0; right: 0; height: 6px; background: rgba(255, 255, 255, .55); }
+.book::before { top: 10px; }
+.book::after { bottom: 46px; }
+.book:hover, .book:focus-visible { transform: translateY(-14px); color: #fff; }
+.book:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.book-title {
+  writing-mode: vertical-rl;
+  font-weight: 800; font-size: 1.02rem; line-height: 1.15; letter-spacing: .01em;
+  max-height: calc(var(--h) - 90px); overflow: hidden;
+  padding-top: 10px;
+}
+.book-count { font-weight: 800; font-size: .95rem; font-variant-numeric: tabular-nums; }
+.book-ink { --c: #1b1d21; border-color: #000; }
+.book-accent { --c: #2547d0; }
+.book-alert { --c: #e8613c; }
+.book-success { --c: #2f9e6a; }
+.book-wood { --c: #8a5a2b; }
+.book-volume { --c: #1b1d21; border-color: #000; }
+.book-volume .book-title { font-size: 1.15rem; }
+.book-volume::before, .book-volume::after { background: #ffb703; }
+@media (prefers-reduced-motion: reduce) { .book { transition: none; } }
+@media (max-width: 640px) {
+  .shelf { --row: 300px; gap: 0 8px; padding: 0 8px; }
+  .book { width: calc(var(--w) * .78); height: calc(var(--h) - 50px); margin-top: calc(var(--row) - var(--h) + 50px); }
+  .book-title { font-size: .86rem; max-height: calc(var(--h) - 140px); }
+}
+
+.series-list { padding-left: 1.4rem; }
+.series-list li { margin: 0 0 1rem; }
+.series-list a { font-weight: 700; }
+.series-blurb { color: var(--muted); }
+
+/* Series page */
+.series-posts { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: 1rem; }
+.series-posts a {
+  display: grid; grid-template-columns: 140px 1fr; gap: 1rem; align-items: start;
+  padding: .8rem; border: 1px solid var(--line); border-radius: var(--radius);
+  color: inherit; text-decoration: none; background: var(--surface);
+}
+.series-posts a:hover { border-color: var(--accent); }
+.series-thumb img, .series-thumb video { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: calc(var(--radius) - 4px); display: block; }
+.series-posts .meta, .series-posts .series-post-title, .series-posts .series-blurb { display: block; }
+.series-post-title { font-weight: 800; font-size: 1.1rem; margin: .15rem 0 .3rem; }
+@media (max-width: 560px) { .series-posts a { grid-template-columns: 88px 1fr; } }
+.series-back { margin-top: 2rem; }
+
+/* On a post: which series, and the neighbors */
+.series-strip {
+  display: inline-block; margin: -.4rem 0 1.2rem; padding: .3rem .7rem;
+  background: var(--accent-soft); border-radius: var(--radius); font-size: .95rem;
+}
+.series-strip a { font-weight: 700; }
+.series-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0 1rem; }
+.series-nav a {
+  display: block; padding: .8rem 1rem; border: 1px solid var(--line); border-radius: var(--radius);
+  text-decoration: none; color: inherit; background: var(--surface);
+}
+.series-nav a:hover { border-color: var(--accent); }
+.series-nav .meta, .series-nav span { display: block; }
+.series-nav a > span:last-child { font-weight: 700; margin-top: .2rem; }
+.series-next { text-align: right; grid-column: 2; }
+@media (max-width: 560px) { .series-nav { grid-template-columns: 1fr; } .series-next { grid-column: 1; } }
+@media print { .series-strip, .series-nav { display: none; } }
+/* Ink spines would vanish on the dark background: lift them a shade. */
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .book-ink, :root:not([data-theme="light"]) .book-volume { --c: #2e333d; } }
+:root[data-theme="dark"] .book-ink, :root[data-theme="dark"] .book-volume { --c: #2e333d; }

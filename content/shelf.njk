@@ -1,0 +1,48 @@
+---
+layout: base.njk
+title: Shelf
+description: "Every themed week of posts as a book on a shelf, plus the articles they grew into. Pick a book to read the series in order."
+permalink: /shelf/
+---
+<section class="intro">
+  <h1>Shelf</h1>
+  <p>Most weeks follow one idea from Monday to Friday. Each book is one of those weeks; pick one to read it in order. The articles are the thicker volumes they grew into.</p>
+</section>
+
+{%- set colors = ["ink", "accent", "alert", "success", "wood"] -%}
+<h2 class="shelf-label">Series</h2>
+<div class="shelf" role="list">
+  {%- for s in series -%}
+  {%- set items = s | seriesItems(collections.posts) -%}
+  {%- if items.length -%}
+  <a class="book book-{{ colors[loop.index0 % colors.length] }}" role="listitem" href="/shelf/{{ s.slug }}/"
+     style="--w: {{ 52 + items.length * 9 }}px; --h: {{ 250 + (loop.index0 * 37) % 70 }}px"
+     title="{{ s.title }} · {{ items.length }} posts">
+    <span class="book-title">{{ s.title }}</span>
+    <span class="book-count" aria-label="{{ items.length }} posts">{{ items.length }}</span>
+  </a>
+  {%- endif -%}
+  {%- endfor -%}
+</div>
+
+{% if collections.articles.length %}
+<h2 class="shelf-label">Articles</h2>
+<div class="shelf" role="list">
+  {%- for a in collections.articles | reverse -%}
+  <a class="book book-volume" role="listitem" href="{{ a.url }}" style="--w: 118px; --h: 300px" title="{{ a.data.title }}">
+    <span class="book-title">{{ a.data.title }}</span>
+    <span class="book-count">{% if a.data.doi %}DOI{% else %}Article{% endif %}</span>
+  </a>
+  {%- endfor -%}
+</div>
+{% endif %}
+
+<h2 class="shelf-label">All series</h2>
+<ol class="series-list">
+  {%- for s in series -%}
+  {%- set items = s | seriesItems(collections.posts) -%}
+  {%- if items.length -%}
+  <li><a href="/shelf/{{ s.slug }}/">{{ s.title }}</a> <span class="meta">· {{ items.length }} posts · {{ items[0].date | readableDate }}</span><br><span class="series-blurb">{{ s.blurb }}</span></li>
+  {%- endif -%}
+  {%- endfor -%}
+</ol>
