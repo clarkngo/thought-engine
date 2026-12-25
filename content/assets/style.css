@@ -99,6 +99,7 @@ main { padding-block: 32px 64px; }
 .post { max-width: var(--prose); margin: 0 auto; }
 .post h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); margin: 6px 0 24px; }
 .post-visual { margin: 0 0 32px; }
+.post-visual > .print-still { display: none; }
 .post-visual > img, .post-visual > video {
   width: 100%; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface);
 }
@@ -240,6 +241,9 @@ main { padding-block: 32px 64px; }
   .post-visual { margin: 0 0 12px; break-inside: avoid; }
   .post-visual > img { width: 3.2in; height: auto; display: block; margin: 0 auto; }
   .post-visual figcaption { font-size: 8pt; line-height: 1.35; margin-top: 4px; }
+  /* Animated SVGs print at their first frame; show the loop's last frame instead. */
+  .post-visual.has-still > img:not(.print-still) { display: none; }
+  .post-visual.has-still > .print-still { display: block; }
 }
 
 /* Home: visual strip */

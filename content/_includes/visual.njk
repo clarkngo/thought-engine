@@ -6,6 +6,7 @@
 <video src="{{ src }}"{% if d.poster %} poster="{{ post.url + d.poster }}"{% endif %} muted loop playsinline {% if mode == "full" %}autoplay controls{% else %}autoplay preload="metadata"{% endif %} aria-label="{{ d.alt }}"></video>
 {%- else -%}
 <img src="{{ src }}" alt="{{ d.alt }}" loading="lazy" decoding="async">
+{%- if mode == "full" and d.still %}<img class="print-still" src="{{ post.url + d.still }}" alt="" aria-hidden="true">{% endif -%}
 {%- endif -%}
 {% endmacro %}
 

@@ -1,4 +1,4 @@
-// Renders an animated SVG to GIF + MP4 beside it, frame by frame (deterministic, no screen recording).
+// Renders an animated SVG to GIF + MP4 beside it (plus <name>-still.png, the last frame, for printing), frame by frame (deterministic, no screen recording).
 //
 //   npm run render -- content/posts/<slug>/visual.svg [--duration 6] [--fps 30]
 //
@@ -9,6 +9,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import puppeteer from "puppeteer-core";
+import { writeStill } from "./lib/still.mjs";
 
 const args = process.argv.slice(2);
 const svgPath = args.find((a) => !a.startsWith("--"));
@@ -52,6 +53,8 @@ try {
     await page.screenshot({ path: path.join(frames, `f${String(i).padStart(4, "0")}.png`) });
   }
   console.log(`Captured ${total} frames`);
+  const still = await writeStill(page, svgPath, { size, fps });
+  if (still) console.log(`Wrote ${still} (print still)`);
 } finally {
   await browser.close();
 }
