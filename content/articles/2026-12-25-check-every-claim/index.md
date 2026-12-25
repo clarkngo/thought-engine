@@ -63,7 +63,7 @@ The **claims ledger** in step 6 is the audit's output and its evidence. It can b
 
 ## Framework 2: The student defense guide
 
-The audit establishes that the claims are sound. The defense guide prepares the student to show that they own them. It generalizes a study guide format I built for a data-science project (a GARCH market-risk model): a single page that takes a team from "we wrote it" to "we can answer for it" [4]. It follows the three parts of the ownership test.
+The audit establishes that the claims are sound. The defense guide prepares the student to show that they own them. It generalizes a study guide format I built for a data-science project (a GARCH market-risk model): a single page that takes a student from "I wrote it" to "I can answer for it" [4]. It follows the three parts of the ownership test.
 
 **Explain**
 
