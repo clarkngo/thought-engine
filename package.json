@@ -7,7 +7,8 @@
     "start": "eleventy && pagefind --site _site && eleventy --serve --incremental",
     "render": "node scripts/render.mjs",
     "carousel": "node scripts/carousel.mjs",
-    "sources": "node scripts/sources.mjs"
+    "sources": "node scripts/sources.mjs",
+    "stills": "node scripts/stills.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.7",

@@ -140,6 +140,12 @@ export default function (eleventyConfig) {
     const num = (f) => Number((f.match(/(\d+)/) || [0, 0])[1]);
     return readdirSync(dir).filter((f) => /^slide-\d+\.svg$/.test(f)).sort((a, b) => num(a) - num(b));
   });
+  // Print still beside an animated SVG visual (<name>-still.png, written by `npm run render` / `npm run stills`).
+  eleventyConfig.addFilter("printStill", (inputPath, visual) => {
+    if (!visual || !visual.endsWith(".svg")) return null;
+    const still = visual.replace(/\.svg$/, "-still.png");
+    return existsSync(path.join(path.dirname(inputPath), still)) ? still : null;
+  });
   eleventyConfig.addFilter("head", (items, n) => items.slice(0, n));
   // Number of distinct posts/articles that cite at least one source.
   eleventyConfig.addFilter("citingCount", (sources) => new Set(sources.flatMap((s) => s.uses.map((u) => u.url))).size);
