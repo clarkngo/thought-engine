@@ -120,7 +120,20 @@
       "2026-12-28-few-teach-how-it-works",
       "2026-12-29-training-required-level-not",
       "2026-12-30-less-understanding-more-eager",
+      "2026-12-31-explain-it-vs-place-it",
       "2027-01-01-five-questions-before-the-tool"
+    ]
+  },
+  {
+    "slug": "capable-once-isnt-reliable",
+    "title": "Capable Once Isn't Reliable",
+    "blurb": "AI agents can do impressive work once. Three studies on what it takes to get it right every time.",
+    "posts": [
+      "2027-01-04-two-hour-task-half-the-time",
+      "2027-01-05-right-every-time",
+      "2027-01-06-better-at-code-than-paperwork",
+      "2027-01-07-three-checks-i-added",
+      "2027-01-08-design-for-every-time"
     ]
   }
 ]
