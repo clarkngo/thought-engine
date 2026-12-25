@@ -141,6 +141,12 @@ Theme: every AI company now teaches AI, mostly how to use its tools; courses on 
 
 **Article (January):** "What a University Adds to an Industry Badge" now combines the microcredential series, the 4Ds week, and this week: complement the vendor courses, don't compete with them.
 
+## Week of Jan 11 (planned)
+
+| Date | Format | Post | Status | Notes |
+|---|---|---|---|---|
+| Mon Jan 11 | article | Check Every Claim (summary post) | 🟡 | Drafted Dec 25: article (`content/articles/2027-01-11-check-every-claim/`) + summary post. Four frameworks on one ownership test (explain, verify, defend): six-step source audit + claims ledger, student defense guide, faculty "assess the trail" model, department/university table. Sources: Walters & Wilder 2023 (fresh), Huxham et al. 2012 (fresh), Theobold 2021 (fresh); callbacks: Beck et al. 2026, Weber-Wulff et al. 2023, Fowles et al. 2026. Audit-line visual (six stations + ledger). Keeps clear of the paper under review (no case numbers, no figure, no mention). After it's live: PDF → Zenodo DOI |
+
 ## Practice-post prompts (pick one, reply in a few sentences)
 
 - A question a student asked this term that the textbook or syllabus didn't answer well.
@@ -150,4 +156,4 @@ Theme: every AI company now teaches AI, mostly how to use its tools; courses on 
 
 ## Next article check
 
-Last article: Dec 11 (The Simulator and the Check Pilot). Next due around mid-January; candidate above (Week of Dec 28).
+Last article: Dec 11 (The Simulator and the Check Pilot). Next: Check Every Claim, queued for Mon Jan 11. After that: "What a University Adds to an Industry Badge" (Week of Dec 28 note) around mid-February.
