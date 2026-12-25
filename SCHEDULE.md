@@ -2,6 +2,8 @@
 
 Weekday posting; Clark reviews each post and replies to comments the same day. Rhythm and formats: see "Posting Cadence & Formats" in CLAUDE.md. Copy text and download visuals from the local Studio page (`npm start` → `/studio/`).
 
+**Posting time:** 11:00 AM Pacific (2:00 PM Eastern), every weekday, chosen Dec 22, 2026. Inside Sprout Social's 11 AM–5 PM window and the East Coast afternoon (Buffer: 3–8 PM best; Iconosquare: afternoons beat mornings, by a small margin), and leaves time to reply to comments in the first hour or two. These are vendor aggregates, so recheck after ~4 weeks against LinkedIn analytics.
+
 Status: ✅ posted · 🟢 ready · 🟡 drafted, needs review · 🔴 needs Clark's input · ⚪ not started
 
 ## Week of Oct 19
@@ -133,13 +135,25 @@ Theme: every AI company now teaches AI, mostly how to use its tools; courses on 
 
 | Date | Format | Post | Status | Notes |
 |---|---|---|---|---|
-| Mon Dec 28 | research | Every AI Company Teaches AI. Few Teach Beginners How It Works. | ✅ | Scheduled on LinkedIn Dec 22; live on the site. Long & Magerko, CHI 2020 (definition; 2020 syllabi aimed at CS majors) + Clark's read of five providers' course pages (Dec 2026). Course-map visual |
-| Tue Dec 29 | quick-take | The EU Still Requires AI Literacy Efforts. It No Longer Requires a Level. | ✅ | Scheduled on LinkedIn Dec 22; live on the site. AI Act Art. 4: 2024 "ensure… a sufficient level" → Reg. (EU) 2026/1744 (OJ 24 Jul 2026) "support… does not require… any specific level". Redline visual |
-| Wed Dec 30 | research | The Less People Understand AI, the More They Want to Use It. | ✅ | Scheduled on LinkedIn Dec 22; live on the site. Tully, Longoni & Appel, J. Marketing 2025: lower literacy → more receptive (27 countries + 6 preregistered studies); 63.8% predicted the opposite; mechanism: magic/awe. Caveat: correlational; Inouzhe 2026 preprint reanalysis. Split-screen visual |
-| Thu Dec 31 | practice | (scheduled on LinkedIn by Clark; no site draft) | ⚪ | Not on the site: no draft here. Original prompt: Someone with no background who finished a short AI course and still didn't understand something basic, or a question that showed the gap. Visual: not a split screen (Wed) |
-| Fri Jan 1 | re-angle | Five Questions a Beginner's AI Course Should Answer | ✅ | Scheduled on LinkedIn Dec 22; live on the site. 7-slide carousel on Long & Magerko's five themes; evidence callbacks to Dec 21, 22, 29, 30 named on each slide. Happy New Year |
+| Mon Dec 28 | research | Every AI Company Teaches AI. Few Teach Beginners How It Works. | ✅ | Scheduled on LinkedIn Dec 22 for 11:00 AM PT; live on the site. Long & Magerko, CHI 2020 (definition; 2020 syllabi aimed at CS majors) + Clark's read of five providers' course pages (Dec 2026). Course-map visual |
+| Tue Dec 29 | quick-take | The EU Still Requires AI Literacy Efforts. It No Longer Requires a Level. | ✅ | Scheduled on LinkedIn Dec 22 for 11:00 AM PT; live on the site. AI Act Art. 4: 2024 "ensure… a sufficient level" → Reg. (EU) 2026/1744 (OJ 24 Jul 2026) "support… does not require… any specific level". Redline visual |
+| Wed Dec 30 | research | The Less People Understand AI, the More They Want to Use It. | ✅ | Scheduled on LinkedIn Dec 22 for 11:00 AM PT; live on the site. Tully, Longoni & Appel, J. Marketing 2025: lower literacy → more receptive (27 countries + 6 preregistered studies); 63.8% predicted the opposite; mechanism: magic/awe. Caveat: correlational; Inouzhe 2026 preprint reanalysis. Split-screen visual |
+| Thu Dec 31 | practice | They Could Explain AI. Placing It in Their Own Work Was Harder. | ✅ | Scheduled on LinkedIn Dec 23 for 11:00 AM PT; published to the site Dec 25. Drafted Dec 22 from Clark's moment; updated to point to the new free course Below the Surface (clarkngo.github.io/courses/below-the-surface, link in first comment): people fresh from a short AI course could explain AI at the surface and in plain language, but struggled to apply it to their own work processes. Callback to Mon Dec 28 (Claude Academy). Exercise (Clark's): walk the capabilities course's mechanisms through one work process. Worksheet visual. Clark's 12:00 PM certification post is also on Dec 31 |
+| Fri Jan 1 | re-angle | Five Questions a Beginner's AI Course Should Answer | ✅ | Scheduled on LinkedIn Dec 22 for 11:00 AM PT; live on the site. 7-slide carousel on Long & Magerko's five themes; evidence callbacks to Dec 21, 22, 29, 30 named on each slide. Happy New Year |
 
 **Article (January):** "What a University Adds to an Industry Badge" now combines the microcredential series, the 4Ds week, and this week: complement the vendor courses, don't compete with them.
+
+## Week of Jan 4: Capable once isn't reliable
+
+Theme: AI agents can do impressive work once; doing it every time is a different problem. Three independent benchmarks (METR, τ-bench, TheAgentCompany), all unused before this week (METR's productivity RCT, used Nov 25, is avoided). Pillars: AI Infrastructure & Agentic Systems, System Architecture. Post at 11:00 AM PT.
+
+| Date | Format | Post | Status | Notes |
+|---|---|---|---|---|
+| Mon Jan 4 | research | AI Can Finish a Two-Hour Task. Half the Time. | ✅ | Scheduled on LinkedIn Dec 23 for 11:00 AM PT; published to the site Dec 25. Kwa, West, Becker et al. (METR), arXiv 2503.14499 v4 (Jul 2026): o3 50% horizon ~110 min; 80% horizons 4–6x shorter, same doubling (204 vs 207 days); "20–30 min" is derived, said so in the first comment. Timeline visual |
+| Tue Jan 5 | quick-take | Right Once. Right Eight Times in a Row? | ✅ | Scheduled on LinkedIn Dec 23 for 11:00 AM PT; published to the site Dec 25. Yao et al., τ-bench, arXiv 2406.12045 (Sierra): GPT-4o retail pass^1 61.2%, pass^8 <25%. Sierra affiliation noted in first comment. Giant-number visual |
+| Wed Jan 6 | research | In a Fake Company, AI Agents Did Better at Code Than at Paperwork. | ✅ | Scheduled on LinkedIn Dec 23 for 11:00 AM PT; published to the site Dec 25. Xu et al., TheAgentCompany, arXiv 2412.14161 v3 (CMU): best agent (Gemini 2.5 Pro) 30.3% of 175 tasks; SDE 37.7, PM 39.3, HR 34.5, admin 13.3, finance 8.3; renamed-user shortcut. Office cutaway visual |
+| Thu Jan 7 | practice | My AI Agents Did What I Asked. I Still Added Three Checks. | ✅ | Scheduled on LinkedIn Dec 23 for 11:00 AM PT; published to the site Dec 25. From Clark's three confirmed moments (queue vs. record, relayed approval, frame checks). Callbacks to Jan 4–6 named in-text; first comment links all three papers. Three-panel comic visual |
+| Fri Jan 8 | re-angle | Design AI Agents for Every Time, Not Once | ✅ | Scheduled on LinkedIn Dec 23 for 11:00 AM PT; published to the site Dec 25. 7-slide carousel: five design moves (my synthesis), each with a named callback to Jan 4–6 |
 
 ## Week of Jan 11 (planned)
 
