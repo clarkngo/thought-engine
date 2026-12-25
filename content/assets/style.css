@@ -233,6 +233,7 @@ main { padding-block: 32px 64px; }
   a { color: inherit; }
   .abstract { background: none; }
   .post-visual video { display: none; }
+  pre, code { white-space: pre-wrap; overflow-wrap: anywhere; }
 }
 
 /* Home: visual strip */
