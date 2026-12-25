@@ -2,7 +2,7 @@
 title: "Check Every Claim"
 subtitle: "Verification frameworks for students, faculty, and institutions, built on one ownership test: explain, verify, defend"
 description: "If AI can produce any text, the useful question is not who wrote it but whether the submitter owns it: can they explain it, verify it, and defend it? Four practical frameworks follow: a six-step source audit and a defense guide for students, an assessment model for faculty, and a division of responsibilities for departments and universities."
-date: 2027-01-11
+date: 2026-12-25
 pillar: "Higher Education & Pedagogy"
 keywords: [verification, source audit, claims ledger, citation errors, academic integrity, AI detectors, oral defense, ownership, assessment, information literacy, higher education]
 abstract: "AI detectors try to answer who wrote a text, and they answer it unreliably. This article proposes a different standard: a person owns what they submit when they can explain it, verify it, and defend it. From that ownership test it builds four practical frameworks. For students, a six-step source audit, in which each step catches a distinct type of citation error, and a defense guide for preparing to answer questions about their own work. For faculty, teaching the audit as a skill and assessing the verification trail instead of guessing provenance. For departments and universities, a division of responsibilities across the library, the teaching center, the program, and institutional policy. The article draws on published evidence on reviewer error, fabricated citations, detector reliability, and oral assessment, and states the limits of that evidence."
@@ -18,7 +18,6 @@ related:
   - 2026-12-14-the-crumple-zone
   - 2026-12-17-afraid-of-the-detector
   - 2026-12-24-diligence-my-name-on-the-briefing
-draft: true
 ---
 
 ## From who wrote it to who owns it
@@ -64,7 +63,7 @@ The **claims ledger** in step 6 is the audit's output and its evidence. It can b
 
 ## Framework 2: The student defense guide
 
-The audit establishes that the claims are sound. The defense guide prepares the student to show that they own them. It generalizes a study guide format I built for a team defending a data-science project (a GARCH market-risk model): a single page that takes a team from "we wrote it" to "we can answer for it" [4]. It follows the three parts of the ownership test.
+The audit establishes that the claims are sound. The defense guide prepares the student to show that they own them. It generalizes a study guide format I built for a data-science project (a GARCH market-risk model): a single page that takes a team from "we wrote it" to "we can answer for it" [4]. It follows the three parts of the ownership test.
 
 **Explain**
 

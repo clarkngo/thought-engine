@@ -39,10 +39,10 @@ If your students had to defend three claims from their last paper, which part of
 
 ## First comment
 
-🔗 Full article: Check Every Claim (with references and a "cite this" block): https://clarkngo.github.io/thought-engine/articles/2027-01-11-check-every-claim/
+🔗 Full article: Check Every Claim (with references and a "cite this" block): https://clarkngo.github.io/thought-engine/articles/2026-12-25-check-every-claim/
 
 Main sources: Walters & Wilder, Scientific Reports 2023 (636 citations from 84 ChatGPT-written reviews on 42 topics); Beck, Eckman, Kern & Kreuter, Harvard Data Science Review 2026 (randomized, 2,784 crowdworkers checking AI-extracted data; callback to the Dec 14 post); Weber-Wulff et al., International Journal for Educational Integrity 2023 (14 detection tools); Huxham, Campbell & Westwood, Assessment & Evaluation in Higher Education 2012 (oral vs written assessment).
 
 ## Visual
 
-Upload `visual.gif` (or `visual.mp4`). Re-render: python3 scripts/visuals/check_every_claim.py, then npm run render -- content/articles/2027-01-11-check-every-claim/visual.svg
+Upload `visual.gif` (or `visual.mp4`). Re-render: python3 scripts/visuals/check_every_claim.py, then npm run render -- content/articles/2026-12-25-check-every-claim/visual.svg

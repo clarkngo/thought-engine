@@ -95,7 +95,7 @@ Theme: what we remember, plan, or are told is not what happened. Check the recor
 | Tue Dec 8 | quick-take | The Reasoning Isn't the Record | ✅ | Posted Dec 8. Redrafted Dec 8 (replaces The Plan Is Not the Action, which overlapped the Oct 21 MAST post). Chen et al. (Anthropic) 2025: Claude 3.7 Sonnet's reasoning admitted a hint it used 25% of the time; DeepSeek R1 39%. Giant-number visual |
 | Wed Dec 9 | research | It Felt Like Less Learning. It Was More. | ✅ | Posted Dec 9. Redrafted Dec 8 (replaces The Training Paradox, the sixth DEC post). Deslauriers et al., PNAS 2019: active learning scored 0.46 SD higher, felt 0.56 SD less like learning; 149 Harvard physics students. Explicit callback to the Nov 25 felt-faster post. Crossover-chart visual |
 | Thu Dec 10 | practice | Not "The Computer Goes Insane" (ScriptedAI launch) | ✅ | Posted Dec 10. Drafted. ScriptedAI is new; leads with Module 01 (2001 → GPT-4 System Card ARC eval). Film-vs-record parallel-rows visual (chat and comic kept as alternates). Monday's first comment points to it |
-| Fri Dec 11 | article | The Simulator and the Check Pilot | ✅ | Posted Dec 11. Drafted: article (content/articles/2026-12-11-…) + summary post. Ladder visual (rung rebuilt). After it's live: PDF → Zenodo DOI |
+| Fri Dec 11 | article | The Simulator and the Check Pilot | ✅ | Posted Dec 11. Drafted: article (content/articles/2026-12-11-…) + summary post. Ladder visual (rung rebuilt). Follow-up: PDF → Zenodo DOI |
 
 ## Week of Dec 14: The human sandwich (planned)
 
@@ -145,7 +145,7 @@ Theme: every AI company now teaches AI, mostly how to use its tools; courses on 
 
 | Date | Format | Post | Status | Notes |
 |---|---|---|---|---|
-| Mon Jan 11 | article | Check Every Claim (summary post) | 🟡 | Drafted Dec 25: article (`content/articles/2027-01-11-check-every-claim/`) + summary post. Four frameworks on one ownership test (explain, verify, defend): six-step source audit + claims ledger, student defense guide, faculty "assess the trail" model, department/university table. Sources: Walters & Wilder 2023 (fresh), Huxham et al. 2012 (fresh), Theobold 2021 (fresh); callbacks: Beck et al. 2026, Weber-Wulff et al. 2023, Fowles et al. 2026. Audit-line visual (six stations + ledger). Keeps clear of the paper under review (no case numbers, no figure, no mention). After it's live: PDF → Zenodo DOI |
+| Mon Jan 11 | article | Check Every Claim (summary post) | 🟢 | Article live on the site Dec 25 (`content/articles/2026-12-25-check-every-claim/`). Summary post (link in first comment) scheduled for Mon Jan 11, 11:00 AM PT. Four frameworks on one ownership test (explain, verify, defend): six-step source audit + claims ledger, student defense guide, faculty "assess the trail" model, department/university table. Sources: Walters & Wilder 2023 (fresh), Huxham et al. 2012 (fresh), Theobold 2021 (fresh); callbacks: Beck et al. 2026, Weber-Wulff et al. 2023, Fowles et al. 2026. Audit-line visual (six stations + ledger). Keeps clear of the paper under review (no case numbers, no figure, no mention). Follow-up: PDF → Zenodo DOI |
 
 ## Practice-post prompts (pick one, reply in a few sentences)
 
@@ -156,4 +156,4 @@ Theme: every AI company now teaches AI, mostly how to use its tools; courses on 
 
 ## Next article check
 
-Last article: Dec 11 (The Simulator and the Check Pilot). Next: Check Every Claim, queued for Mon Jan 11. After that: "What a University Adds to an Industry Badge" (Week of Dec 28 note) around mid-February.
+Last article: Dec 25 (Check Every Claim, live on the site; LinkedIn summary post Mon Jan 11, 11:00 AM PT). After that: "What a University Adds to an Industry Badge" (Week of Dec 28 note) around mid-February.

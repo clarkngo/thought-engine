@@ -1,4 +1,4 @@
-"""Visual for the article "Check Every Claim" (2027-01-11). Writes visual.svg.
+"""Visual for the article "Check Every Claim" (2026-12-25). Writes visual.svg.
 
 Layout: a six-station audit line (two rows of three numbered stations). A pixel claim card moves station to
 station, one per second; each station names the error it catches. Below, a claims ledger fills row by row with
@@ -10,7 +10,7 @@ from pathlib import Path
 from people import STUDENT
 from pixel import ACCENT, ALERT, INK, SUCCESS, document, pixel_arrow, sprite, title
 
-OUT = Path(__file__).resolve().parents[2] / "content/articles/2027-01-11-check-every-claim/visual.svg"
+OUT = Path(__file__).resolve().parents[2] / "content/articles/2026-12-25-check-every-claim/visual.svg"
 GRAY = "#5d6470"
 LOOP = 6
 
