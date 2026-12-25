@@ -40,7 +40,7 @@ Two lines of evidence suggest that checking is harder than it looks, and that AI
 
 **AI produces confident citation errors.** Walters and Wilder asked ChatGPT to write short literature reviews on 42 topics and checked all 636 citations [2]. Of the GPT-3.5 citations, 55% were fabricated; of the GPT-4 citations, 18% were. Among the citations to real works, 43% (GPT-3.5) and 24% (GPT-4) contained substantive errors. Newer models have likely improved, but the pattern matters more than the rate: a plausible reference is not a verified one.
 
-**People catch surface errors more readily than conceptual ones.** In a randomized experiment, Beck and colleagues asked 2,784 participants to check values an AI had extracted from corporate emissions reports [3]. Participants corrected swapped-digit typos 82% of the time, but errors that required understanding the reporting rules only 31% of the time. (This study is a callback to two December posts on this site.) The participants were crowdworkers, not students, and the task was data extraction, not citation. Still, the shape of the result is the problem a source audit has to solve: a quick review finds the error that looks wrong, and misses the one that requires knowing what the source actually claims.
+**People catch surface errors more readily than conceptual ones.** In a randomized experiment, Beck and colleagues asked 2,784 participants to check values an AI had extracted from corporate emissions reports [3]. Participants corrected swapped-digit typos 82% of the time, but errors that required understanding the task's rules only 31% of the time. (This study is a callback to two December posts on this site.) The participants were crowdworkers, not students, and the task was data extraction, not citation. Still, the shape of the result is the problem a source audit has to solve: a quick review finds the error that looks wrong, and misses the one that requires knowing what the source actually claims.
 
 Together, these findings suggest that "check your sources" is not enough as an instruction. Students need a procedure that targets the errors a quick look misses.
 
@@ -86,7 +86,7 @@ The defense guide is preparation, not assessment. Its value is that a student wh
 
 ## Framework 3: For faculty, teach the audit and assess the trail
 
-**Teach the audit as a skill.** The Beck experiment suggests that untrained review is biased toward surface errors [3]. The audit's six error types give faculty a vocabulary for teaching what to look for. In practice that can mean modeling an audit of one claim in class, giving students a short source with planted errors of different types, or asking for a ledger on a small assignment before a large one.
+**Teach the audit as a skill.** The Beck experiment suggests that a quick review is biased toward surface errors [3]. The audit's six error types give faculty a vocabulary for teaching what to look for. In practice that can mean modeling an audit of one claim in class, giving students a short source with planted errors of different types, or asking for a ledger on a small assignment before a large one.
 
 **Assess the trail, not the provenance.** The two models compare as follows.
 
@@ -100,7 +100,7 @@ The defense guide is preparation, not assessment. Its value is that a student wh
 
 The sample makes the model affordable. An instructor does not need to check every claim, only a few, chosen at random or because they carry the argument. If the sampled claims hold and the student can explain them, the trail is credible. If they do not, the conversation that follows is itself an assessment and a lesson.
 
-Short oral defenses have precedent. An introductory computing course that allowed AI and added weekly oral code reviews saw AI use rise while exam averages held steady (one course, a preprint, discussed in an earlier post on this site) [5]. In a study of biology students, Huxham, Campbell, and Westwood found that students scored higher on oral than on written assessment of the same questions, with no evidence that particular groups were disadvantaged; students were more nervous about oral assessment but many considered it more useful and more professional [6]. Theobold describes practical considerations and lessons from running oral exams in statistics courses [7].
+Short oral defenses have precedent. An introductory computing course that allowed AI and added weekly oral code reviews saw AI use rise while exam averages held steady (one course, a preprint, discussed in an earlier post on this site) [5]. In a study of two student cohorts (n = 99 and n = 29), Huxham, Campbell, and Westwood found that students scored higher on oral than on written assessment, with no evidence that particular groups were disadvantaged; students were more nervous about oral assessment but many considered it more useful and more professional [6]. Theobold describes practical considerations and lessons from running oral exams in statistics courses [7].
 
 This article deliberately stops at the level of the trail and the defense. How to redesign individual tasks and rubrics around ownership is the subject of companion work in preparation.
 
@@ -113,7 +113,7 @@ Faculty cannot do this alone. Each part of the institution has a piece of it.
 | **Library** | Teach the audit, especially tracing (step 1) and versions (step 2), as part of information-literacy instruction. Protect full-text access: when the published version is behind a paywall, students cite whatever version they can reach, which makes version mismatch an access problem as much as a skill problem. |
 | **Teaching and learning center** | Train faculty to teach the audit and to run short, fair oral defenses: what to ask, how long to take, how to keep it consistent across students. |
 | **Department or program** | Scaffold the skills across the curriculum: a small audit with a ledger in the first year, a fuller audit in mid-program courses, and a complete defense guide and oral defense at the capstone. Share one rubric so students meet the same standard in every course. |
-| **University** | Write academic-integrity policy around ownership (explain, verify, defend) rather than detector verdicts. Name approved AI tools so students can use them openly in the audit. Build equity provisions into oral defense: accommodations, alternatives for students with anxiety or speech-related disabilities, and assessor training [6, 7]. |
+| **University** | Write academic-integrity policy around ownership (explain, verify, defend) rather than detector verdicts. Name approved AI tools so students can use them openly in the audit. Build equity provisions into oral defense, since students report more nervousness about oral assessment [6]. The provisions proposed here: accommodations, alternatives for students with anxiety or speech-related disabilities, and assessor training. |
 
 The common thread is that verification becomes something the institution teaches and supports, rather than something it polices after the fact.
 
@@ -135,7 +135,7 @@ This article is a set of design proposals, not an empirical study.
 
 - **The frameworks are untested as a set.** The six audit steps are derived from common, documented error types, not from a trial showing that teaching them reduces errors. Whether they do is an open, testable question.
 - **Indirect evidence.** The reviewer study [3] used crowdworkers checking data extraction, not students checking citations. The citation study [2] tested 2023 models, and error rates for current models are likely lower.
-- **Small and early evidence on oral defense.** The computing course [5] is one course reported in a preprint, with averages rather than a controlled comparison. The oral-assessment study [6] involved biology students at one institution.
+- **Small and early evidence on oral defense.** The computing course [5] is one course reported in a preprint, with averages rather than a controlled comparison. The oral-assessment study [6] involved two small cohorts (n = 99 and n = 29).
 - **Costs and equity.** Oral defenses take time and can disadvantage some students; the sampling approach reduces the cost but does not remove it. The equity provisions proposed here need institutional resources and evaluation.
 - **Detectors may improve.** The argument does not depend on detectors failing. Even an accurate detector would answer a question about authorship, not ownership.
 
