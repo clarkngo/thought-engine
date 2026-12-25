@@ -237,6 +237,9 @@ main { padding-block: 32px 64px; }
   h1, h2, h3, h4, p:has(> strong:only-child) { break-after: avoid; page-break-after: avoid; }
   h2, h3, tr, li, figure, img, pre, blockquote { break-inside: avoid; page-break-inside: avoid; }
   p { orphans: 3; widows: 3; }
+  .post-visual { margin: 0 0 12px; break-inside: avoid; }
+  .post-visual > img { width: 3.2in; height: auto; display: block; margin: 0 auto; }
+  .post-visual figcaption { font-size: 8pt; line-height: 1.35; margin-top: 4px; }
 }
 
 /* Home: visual strip */
