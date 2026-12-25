@@ -159,7 +159,7 @@ Theme: AI agents can do impressive work once; doing it every time is a different
 
 | Date | Format | Post | Status | Notes |
 |---|---|---|---|---|
-| Mon Jan 11 | article | Check Every Claim (summary post) | 🟢 | Article live on the site Dec 25 (`content/articles/2026-12-25-check-every-claim/`). Summary post (link in first comment) scheduled for Mon Jan 11, 11:00 AM PT. Four frameworks on one ownership test (explain, verify, defend): six-step source audit + claims ledger, student defense guide, faculty "assess the trail" model, department/university table. Sources: Walters & Wilder 2023 (fresh), Huxham et al. 2012 (fresh), Theobold 2021 (fresh); callbacks: Beck et al. 2026, Weber-Wulff et al. 2023, Fowles et al. 2026. Audit-line visual (six stations + ledger). Keeps clear of the paper under review (no case numbers, no figure, no mention). Follow-up: PDF → Zenodo DOI |
+| Mon Jan 11 | article | Check Every Claim (summary post) | 🟢 | Article live on the site Dec 25 (`content/articles/2026-12-25-check-every-claim/`). Summary post (link in first comment) scheduled for Mon Jan 11, 11:00 AM PT. Four frameworks on one ownership test (explain, verify, defend): six-step source audit + claims ledger, student defense guide, faculty "assess the trail" model, department/university table. Sources: Walters & Wilder 2023 (fresh), Huxham et al. 2012 (fresh), Theobold 2021 (fresh); callbacks: Beck et al. 2026, Weber-Wulff et al. 2023, Fowles et al. 2026. Audit-line visual (six stations + ledger). Keeps clear of the paper under review (no case numbers, no figure, no mention). DOI 10.5281/zenodo.25626598 (Zenodo, Dec 25) |
 
 ## Practice-post prompts (pick one, reply in a few sentences)
 
