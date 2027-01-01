@@ -1,7 +1,7 @@
 ---
 title: "Five Questions a Beginner's AI Course Should Answer"
-description: "A New Year's carousel closing the week on AI courses: the five questions from Long and Magerko's AI literacy framework, with the evidence for why each matters. Tool courses mostly answer one."
-date: 2027-01-01
+description: "A carousel on what a beginner's AI course should cover: the five questions from Long and Magerko's AI literacy framework, with the evidence for why each matters. Tool courses mostly answer one."
+date: 2027-01-22
 pillar: "Higher Education & Pedagogy"
 format: re-angle
 keywords: [AI literacy, beginners, AI course design, Long and Magerko, complementary courses, carousel]
@@ -23,7 +23,7 @@ sources:
     url: "https://doi.org/10.1148/radiol.222176"
 ---
 
-Happy New Year. This week I mapped the AI courses the big companies offer. Most teach beginners to use the tools, and most courses on how AI works assume you code.
+A few weeks ago I mapped the AI courses the big companies offer. Most teach beginners to use the tools, and most courses on how AI works assume you code.
 
 So what should a course for someone starting from zero cover? Long and Magerko's [AI literacy framework](https://doi.org/10.1145/3313831.3376727) organizes it as five questions. Tool courses mostly answer one: how to use it.
 

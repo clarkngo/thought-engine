@@ -1,4 +1,4 @@
-"""Carousel for "Five Questions a Beginner's AI Course Should Answer" (2027-01-01, re-angle of the Dec 28-30 week).
+"""Carousel for "Five Questions a Beginner's AI Course Should Answer" (2027-01-22, moved from 2027-01-01; re-angle of the Dec 28-30 week).
 
 The five questions are the themes of Long & Magerko's AI literacy framework (CHI 2020). The evidence lines are callbacks
 to earlier posts, each named on its slide. Cover, one slide per question, and a closing slide. Writes static slide
@@ -89,7 +89,6 @@ def closing():
         text_lines(["Learn the tool from", "the company that makes it."], 200, 70, INK, 800, 84)
         + text_lines(["Learn how it works from", "a course that starts at zero."], 420, 70, ACCENT, 800, 84)
         + text_lines(["Which of the five would", "you teach first?"], 680, 44, ALERT, 800, 58)
-        + text_lines(["Happy New Year."], 850, 36, INK, 700)
         + f'\n  <text x="60" y="934" font-size="22" fill="{GRAY}">Five questions: Long &amp; Magerko, What is AI Literacy?, CHI 2020.</text>'
     )
 

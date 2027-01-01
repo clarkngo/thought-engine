@@ -45,12 +45,12 @@ What's one process in your work you'd walk through first?
 
 ## First comment
 
+📘 Below the Surface: How AI Works, Where It Breaks, and Where It Fits in Your Work (free, self-paced): https://clarkngo.github.io/courses/below-the-surface/
+New to how AI works? Start with How AI Works: Starting From Zero: https://clarkngo.github.io/courses/how-ai-works/
+
 🔗 Anthropic, Claude Academy, "AI capabilities and limitations" (free course; covers next-token prediction, knowledge, working memory, steerability, and context limits): https://academy.claude.com/
 
 The four questions are my own exercise built on those mechanisms, not part of Anthropic's course.
-
-📘 Below the Surface: How AI Works, Where It Breaks, and Where It Fits in Your Work (free, self-paced): https://clarkngo.github.io/courses/below-the-surface/
-New to how AI works? Start with How AI Works: Starting From Zero: https://clarkngo.github.io/courses/how-ai-works/
 
 ## Visual
 

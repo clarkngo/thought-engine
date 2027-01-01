@@ -2,9 +2,7 @@
 
 ## Post
 
-Happy New Year.
-
-This week I mapped the AI courses the big companies offer.
+A few weeks ago I mapped the AI courses the big companies offer.
 
 Most teach beginners to use the tools. Most courses on how AI works assume you code.
 
@@ -20,7 +18,7 @@ An AI literacy framework from Long and Magerko organizes it as five questions:
 
 Tool courses mostly answer one: how to use it.
 
-The carousel pairs each question with the evidence from the past two weeks.
+The carousel pairs each question with evidence from my earlier posts.
 
 Learn the tool from the company that makes it.
 
@@ -30,7 +28,7 @@ Which of the five would you teach first?
 
 [🔗 Link to research in the first comment]
 
-#AILiteracy #LifelongLearning #HigherEd #Upskilling #NewYear
+#AILiteracy #LifelongLearning #HigherEd #Upskilling
 
 ## First comment
 
